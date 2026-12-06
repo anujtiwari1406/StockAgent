@@ -9,8 +9,8 @@ INDIA,SinglePrompt_LLM,Sharpe Ratio,-1.379,-2.407,-0.03
 INDIA,SinglePrompt_LLM,Cumulative Return (%),-25.97,-46.06,6.52
 INDIA,MultiAgent_NoGuardrail,Sharpe Ratio,-1.103,-2.156,0.478
 INDIA,MultiAgent_NoGuardrail,Cumulative Return (%),-18.23,-39.58,19.0
-INDIA,MultiAgent_With_CVaR_Guardrail,Sharpe Ratio,-1.097,-2.268,0.294
-INDIA,MultiAgent_With_CVaR_Guardrail,Cumulative Return (%),-18.09,-40.81,14.79
+INDIA,MultiAgent_With_CVaR_Guardrail,Sharpe Ratio,-1.092,-2.272,0.313
+INDIA,MultiAgent_With_CVaR_Guardrail,Cumulative Return (%),-17.91,-40.83,15.41
 US,EqualWeight_1N,Sharpe Ratio,1.134,-0.334,3.169
 US,EqualWeight_1N,Cumulative Return (%),44.92,-2.66,119.42
 US,Index_BuyHold,Sharpe Ratio,0.679,-0.614,2.484
@@ -21,5 +21,5 @@ US,SinglePrompt_LLM,Sharpe Ratio,0.651,-0.764,2.704
 US,SinglePrompt_LLM,Cumulative Return (%),30.41,-16.62,112.39
 US,MultiAgent_NoGuardrail,Sharpe Ratio,0.733,-0.737,2.738
 US,MultiAgent_NoGuardrail,Cumulative Return (%),34.01,-17.83,112.8
-US,MultiAgent_With_CVaR_Guardrail,Sharpe Ratio,1.134,-0.316,3.129
-US,MultiAgent_With_CVaR_Guardrail,Cumulative Return (%),43.44,-2.42,112.41
+US,MultiAgent_With_CVaR_Guardrail,Sharpe Ratio,1.125,-0.265,3.095
+US,MultiAgent_With_CVaR_Guardrail,Cumulative Return (%),40.16,0.28,99.74

@@ -14,7 +14,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from src.agents import LLMCache
+from src.agents import LLMCache, extract_weights_dict
+from src.backtester import BacktestMetrics, BacktestResult, compute_and_save_bootstrap_ci
 from src.baselines import (
     EqualWeightStrategy,
     RollingMarkowitzMVO,
@@ -23,7 +24,7 @@ from src.baselines import (
 )
 from src.config import CONFIG, DATA_DIR
 from src.data_loader import DataLoader
-from src.risk_guardrail import DeterministicRiskGuardrail, GuardrailResult
+from src.risk_guardrail import DeterministicRiskGuardrail, GuardrailResult, compute_regime
 
 
 class TestRiskGuardrail(unittest.TestCase):
@@ -189,6 +190,79 @@ class TestLLMCaching(unittest.TestCase):
         test_file = cache._get_cache_file(market, date, model, role)
         if test_file.exists():
             test_file.unlink()
+
+
+class TestProductionHardening(unittest.TestCase):
+    """Tests regime detection, weight sanitization, guardrail immutability, and bootstrap CIs."""
+
+    def test_compute_regime_normal_and_stress(self):
+        dates = pd.date_range("2025-01-01", periods=80, freq="B")
+        uptrend = pd.Series(np.linspace(100.0, 140.0, 80), index=dates)
+        downtrend = pd.Series(np.linspace(140.0, 90.0, 80), index=dates)
+
+        self.assertEqual(compute_regime(uptrend, uptrend), "normal")
+        self.assertEqual(compute_regime(downtrend, downtrend), "stress")
+
+    def test_extract_weights_sanitizes_negative_and_nan(self):
+        tickers = ["A", "B", "C"]
+        raw = {
+            "allocations": [
+                {"ticker": "A", "weight": -0.5},
+                {"ticker": "B", "weight": float("nan")},
+                {"ticker": "C", "weight": 0.4},
+            ]
+        }
+        w = extract_weights_dict(raw, tickers)
+        self.assertAlmostEqual(sum(w.values()), 1.0, places=6)
+        self.assertTrue(all(val >= 0.0 for val in w.values()))
+        self.assertAlmostEqual(w["C"], 1.0, places=6)
+
+    def test_guardrail_does_not_mutate_instance_cap_and_handles_short_history(self):
+        guardrail = DeterministicRiskGuardrail(max_single_stock_weight=0.20)
+        tickers = ["A", "B", "C", "D", "E"]
+        dates = pd.date_range("2025-01-01", periods=2, freq="B")
+        short_prices = pd.DataFrame(np.ones((2, 5)) * 100.0, index=dates, columns=tickers)
+        short_bench = pd.Series([1000.0, 1001.0], index=dates)
+        res = guardrail.project(np.array([0.6, 0.4, 0.0, 0.0, 0.0]), tickers, short_prices, short_bench, dates[-1])
+        self.assertAlmostEqual(float(np.sum(res.weights)), 1.0, places=6)
+        self.assertEqual(guardrail.max_stock_weight, 0.20)
+
+    def test_bootstrap_ci_export(self):
+        import tempfile
+        dates = pd.date_range("2025-01-01", periods=40, freq="B")
+        rng = np.random.default_rng(7)
+        eq = pd.Series(10000.0 * np.cumprod(1.0 + rng.normal(0.001, 0.01, size=40)), index=dates)
+        metrics = BacktestMetrics(
+            strategy_name="TestStrat",
+            market="us",
+            cumulative_return=float(eq.iloc[-1] / eq.iloc[0] - 1.0),
+            cagr=0.1,
+            annualized_volatility=0.15,
+            sharpe_ratio=0.5,
+            sortino_ratio=0.6,
+            max_drawdown=0.05,
+            calmar_ratio=2.0,
+            avg_turnover=0.1,
+            total_transaction_costs=10.0,
+            intervention_rate_pct=0.0,
+            mean_l1_adjustment=0.0,
+        )
+        res = BacktestResult(
+            strategy_name="TestStrat",
+            market="us",
+            metrics=metrics,
+            equity_curve=eq,
+            drawdown_curve=pd.Series(0.0, index=dates),
+            daily_returns=eq.pct_change().fillna(0.0),
+            weights_history=pd.DataFrame(1.0, index=dates, columns=["A"]),
+            rebalance_dates=[dates[0]],
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_csv = compute_and_save_bootstrap_ci([res], Path(tmpdir), n_resamples=50, block_size=5)
+            self.assertTrue(out_csv.exists())
+            df = pd.read_csv(out_csv)
+            self.assertEqual(len(df), 2)
+            self.assertTrue((df["95% CI Lower"] <= df["95% CI Upper"]).all())
 
 
 if __name__ == "__main__":

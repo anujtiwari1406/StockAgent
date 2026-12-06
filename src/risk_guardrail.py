@@ -147,7 +147,9 @@ class DeterministicRiskGuardrail:
         returns_matrix: np.ndarray,
         eff_vol_cap: float,
         eff_cvar_cap: float,
+        max_stock_weight: float | None = None,
     ) -> Tuple[bool, List[str], float, float]:
+        effective_max_weight = self.max_stock_weight if max_stock_weight is None else max_stock_weight
         violations: List[str] = []
         # 1. Fully invested
         sum_w = float(np.sum(weights))
@@ -157,8 +159,8 @@ class DeterministicRiskGuardrail:
         for i, w_i in enumerate(weights):
             if w_i < self.min_stock_weight - self.tol:
                 violations.append(f"Shorting constraint violated: asset {i} weight {w_i:.4f} < {self.min_stock_weight}")
-            if w_i > self.max_stock_weight + self.tol:
-                violations.append(f"Concentration cap violated: asset {i} weight {w_i:.4f} > {self.max_stock_weight:.2f}")
+            if w_i > effective_max_weight + self.tol:
+                violations.append(f"Concentration cap violated: asset {i} weight {w_i:.4f} > {effective_max_weight:.2f}")
         # 3. Volatility
         ann_vol = compute_annualized_volatility(weights, cov_matrix, self.trading_days)
         if ann_vol > eff_vol_cap + self.tol:
@@ -191,11 +193,27 @@ class DeterministicRiskGuardrail:
 
         # Align assets order
         aligned_returns = price_slice[asset_names].pct_change().dropna()
+        n_assets = len(asset_names)
+        if len(aligned_returns) < 2:
+            w_eq = np.ones(n_assets) / n_assets
+            return GuardrailResult(
+                weights=w_eq,
+                weights_dict={asset: float(w_eq[i]) for i, asset in enumerate(asset_names)},
+                intervened=True,
+                l1_adjustment=float(np.sum(np.abs(w_eq - np.asarray(w_proposed, dtype=float)))),
+                annualized_volatility=0.0,
+                cvar_95=0.0,
+                violations=["Insufficient return history (<2 observations); defaulted to 1/N"],
+                solver_status="insufficient_history_equal_weight",
+                regime="normal",
+                cap_details={"vol_cap": 0.20, "cvar_cap": 0.025, "max_weight": self.max_stock_weight},
+            )
+
         R = aligned_returns.to_numpy()
         cov = aligned_returns.cov().to_numpy()
 
-        # Regime detection (stress vs normal)
-        regime = compute_regime(price_slice.iloc[-1], bench_slice.iloc[-1])
+        # Regime detection (stress vs normal) using benchmark time series up to rebalance_date
+        regime = compute_regime(bench_slice, bench_slice)
 
         # Minimum‑variance reference for feasibility floor
         w_minvar, min_vol, min_cvar = compute_minimum_variance_portfolio(
@@ -217,32 +235,26 @@ class DeterministicRiskGuardrail:
             cvar_cap = max(min_cvar * 1.05, bench_cvar * 0.90)
         else:  # normal / bull
             max_weight_cap = max(0.25, self.max_stock_weight)
-            vol_cap = max(min_vol * 1.05, self.max_stock_weight)  # keep feasible, not too tight
+            vol_cap = max(min_vol * 1.05, 0.20)  # keep feasible, not too tight
             cvar_cap = max(min_cvar * 1.05, bench_cvar * 1.25)
 
         # Ensure caps are never below a safety floor
         vol_cap = max(vol_cap, min_vol * 1.05, 0.05)
         cvar_cap = max(cvar_cap, min_cvar * 1.05, 0.001)
 
-        # Update internal max_stock_weight temporarily for this projection
-        original_max_weight = self.max_stock_weight
-        self.max_stock_weight = max_weight_cap
-
-        # Effective caps for evaluation
+        # Effective caps for evaluation (thread-safe: no instance state mutation)
         eff_vol_cap = vol_cap
         eff_cvar_cap = cvar_cap
 
         # Check feasibility of raw proposal
-        w_raw = np.array(w_proposed, dtype=float)
+        w_raw = np.nan_to_num(np.array(w_proposed, dtype=float), nan=0.0, posinf=1.0, neginf=0.0)
         is_feasible, violations, raw_vol, raw_cvar = self.evaluate_constraints(
-            w_raw, cov, R, eff_vol_cap, eff_cvar_cap
+            w_raw, cov, R, eff_vol_cap, eff_cvar_cap, max_stock_weight=max_weight_cap
         )
 
         if is_feasible:
-            clean_weights = np.clip(w_raw, self.min_stock_weight, self.max_stock_weight)
+            clean_weights = np.clip(w_raw, self.min_stock_weight, max_weight_cap)
             clean_weights = clean_weights / np.sum(clean_weights)
-            # Restore original cap
-            self.max_stock_weight = original_max_weight
             return GuardrailResult(
                 weights=clean_weights,
                 weights_dict={asset: float(clean_weights[i]) for i, asset in enumerate(asset_names)},
@@ -257,8 +269,6 @@ class DeterministicRiskGuardrail:
             )
 
         # Projection via SLSQP
-        n_assets = len(asset_names)
-
         def objective(w: np.ndarray) -> float:
             diff = w - w_raw
             return 0.5 * float(np.dot(diff, diff))
@@ -271,8 +281,8 @@ class DeterministicRiskGuardrail:
             {"type": "ineq", "fun": lambda w: eff_vol_cap - compute_annualized_volatility(w, cov, self.trading_days)},
             {"type": "ineq", "fun": lambda w: eff_cvar_cap - compute_historical_cvar(w, R, self.cvar_confidence_level)},
         ]
-        bounds = [(self.min_stock_weight, self.max_stock_weight) for _ in range(n_assets)]
-        w0 = np.clip(w_raw, self.min_stock_weight, self.max_stock_weight)
+        bounds = [(self.min_stock_weight, max_weight_cap) for _ in range(n_assets)]
+        w0 = np.clip(w_raw, self.min_stock_weight, max_weight_cap)
         if np.sum(w0) > 0:
             w0 = w0 / np.sum(w0)
         else:
@@ -309,14 +319,12 @@ class DeterministicRiskGuardrail:
                 w_safe = w_minvar
                 solver_status = "projected_to_minvar"
 
-        w_safe = np.clip(w_safe, self.min_stock_weight, self.max_stock_weight)
-        w_safe = w_safe / np.sum(w_safe)
+        w_safe = np.clip(w_safe, self.min_stock_weight, max_weight_cap)
+        w_sum = float(np.sum(w_safe))
+        w_safe = (w_safe / w_sum) if w_sum > 0 else (np.ones(n_assets) / n_assets)
         l1_delta = float(np.sum(np.abs(w_safe - w_raw)))
         final_vol = compute_annualized_volatility(w_safe, cov, self.trading_days)
         final_cvar = compute_historical_cvar(w_safe, R, self.cvar_confidence_level)
-
-        # Restore original max weight cap
-        self.max_stock_weight = original_max_weight
 
         return GuardrailResult(
             weights=w_safe,
