@@ -1,0 +1,67 @@
+{
+  "response": {
+    "date": "2025-06-26",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.0
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.0
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.2
+      }
+    ],
+    "strategy_rationale": "The portfolio favors stocks showing strong bullish momentum and favorable risk-adjusted returns, specifically capitalizing on leaders like RELIANCE.NS and BHARTIARTL.NS. Financial heavyweights HDFCBANK.NS and ICICIBANK.NS receive strong allocations due to stable technicals and reasonable valuations. High ROE IT stocks like INFY.NS are included for quality, while underperformers and bearish trends (HINDUNILVR.NS, SUNPHARMA.NS) are avoided.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "BHARTIARTL.NS",
+      "HDFCBANK.NS",
+      "ICICIBANK.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "SUNPHARMA.NS",
+      "TCS.NS",
+      "ITC.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The quantitative committee weighed momentum signals against valuation constraints. RELIANCE.NS and BHARTIARTL.NS showed exceptional 60-day momentum and bullish trends, commanding the highest allocations despite slightly elevated valuations. Banking names HDFCBANK.NS and ICICIBANK.NS maintained robust capital allocations based on balanced leverage and strong sentiment. Conversely, HINDUNILVR.NS and SUNPHARMA.NS were completely trimmed due to bearish trends and weak momentum indicators."
+  },
+  "prompt_tokens": 804,
+  "completion_tokens": 645,
+  "cached_at": "2026-11-18 23:52:40"
+}

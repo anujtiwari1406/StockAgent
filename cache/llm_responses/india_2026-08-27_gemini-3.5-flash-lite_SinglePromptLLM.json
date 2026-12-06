@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-08-27",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.03
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes momentum and strong fundamental efficiency. ICICIBANK is the primary overweight due to its bullish trend and strong momentum. TCS and INFY are favored for their high ROE and reasonable valuations despite neutral trends. Defensive positions in HDFCBANK, HINDUNILVR, and ITC are minimized due to bearish technical signals and poor recent momentum.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HDFCBANK.NS",
+      "HINDUNILVR.NS",
+      "ITC.NS"
+    ],
+    "audit_log": "The strategy committee debated the risk of high debt in LT and BHARTIARTL against their growth potential. It was decided to maintain moderate exposure to these. The consensus was to aggressively overweight ICICIBANK due to the clear bullish trend (RSI 59.53, Mom 16.3%). Bearish stocks (HDFCBANK, HINDUNILVR, ITC) were assigned minimal weights to protect against further downside momentum. TCS and INFY were selected for their superior ROE profiles, acting as the core of the portfolio."
+  },
+  "prompt_tokens": 793,
+  "completion_tokens": 595,
+  "cached_at": "2026-11-18 23:57:04"
+}

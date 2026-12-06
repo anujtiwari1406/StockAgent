@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-07-14",
+    "market": "us",
+    "macro_outlook": "The broad market exhibits strong bullish momentum with multiple mega-cap leaders in sustained upward trends, though some high-flying tech and growth names are approaching overbought RSI levels.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend with balanced RSI at 55.04 and positive MACD, offering controlled volatility and steady momentum."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend with robust 60d momentum (35.6%) and supportive MACD, offset slightly by an RSI near overbought at 71.25."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Exceptional 60d momentum (57.0%) and strong MACD, though elevated volatility (26.9%) and an RSI of 72.95 suggest short-term mean-reversion risks."
+      },
+      {
+        "ticker": "AMZN",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Solid bullish continuation with healthy 60d momentum (29.5%) and a moderate RSI of 64.76."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Stable upward trend supported by positive MACD and a balanced RSI of 62.05."
+      },
+      {
+        "ticker": "META",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Powerful trend supported by strong MACD and substantial 60d momentum (43.6%) while maintaining a healthy RSI of 58.71."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Steady bullish trend and solid momentum supported by favorable MACD and moderate RSI."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.3,
+        "signal": "HOLD",
+        "key_rationale": "Low volatility and steady trend, but lacks aggressive momentum compared to the broader tech and growth cohort."
+      },
+      {
+        "ticker": "PG",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with negative MACD, negative 60d momentum, and an RSI approaching oversold at 31.45."
+      },
+      {
+        "ticker": "XOM",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Bullish technical posture with positive MACD and healthy RSI indicating stable medium-term trend strength."
+      }
+    ],
+    "top_picks": [
+      "MSFT",
+      "META",
+      "NVDA"
+    ],
+    "cautions": [
+      "PG",
+      "NVDA"
+    ]
+  },
+  "prompt_tokens": 649,
+  "completion_tokens": 830,
+  "cached_at": "2026-11-18 21:50:23"
+}

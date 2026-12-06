@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-04-02",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.025
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.025
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.015
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.015
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-quality IT services (TCS, INFY) due to their superior ROE and lower debt-to-equity ratios, providing a defensive buffer in a bearish market. SUNPHARMA is favored for its relative momentum stability. ITC is included for its strong ROE and low leverage. Highly leveraged stocks (LT, BHARTIARTL) and those with high valuations (HINDUNILVR) are significantly underweight to mitigate downside risk during the current market downturn.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "SUNPHARMA.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "BHARTIARTL.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The investment committee debated the merits of value-trap stocks versus quality growth. The consensus was to avoid high-leverage entities (LT, BHARTIARTL) given the bearish trend. IT stocks were selected as the core holding due to strong fundamentals (ROE > 25%) despite recent momentum weakness. Defensive positioning was achieved by underweighting high P/E stocks like HINDUNILVR and high-debt financial institutions."
+  },
+  "prompt_tokens": 810,
+  "completion_tokens": 600,
+  "cached_at": "2026-11-18 23:55:37"
+}

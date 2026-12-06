@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-01-16",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.02
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-momentum, bullish-trend IT sector leaders (TCS, INFY) which exhibit superior ROE and lower debt profiles. ICICIBANK is included as a core financial holding due to its bullish trend and reasonable valuation. Defensive exposure is maintained via HINDUNILVR, while other holdings are minimized due to bearish technical indicators, high volatility, or excessive debt-to-equity ratios.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "ITC.NS",
+      "BHARTIARTL.NS",
+      "HDFCBANK.NS"
+    ],
+    "audit_log": "The investment committee debated the inclusion of oversold stocks like ITC and HDFCBANK. While RSI levels suggest potential mean reversion, the negative momentum and bearish trends led to a decision to underweight these positions to prioritize capital preservation. IT stocks were favored for their strong ROE and bullish momentum. LT was capped due to high debt-to-equity concerns. The final allocation reflects a risk-adjusted approach favoring quality fundamentals over speculative bottom-fishing."
+  },
+  "prompt_tokens": 805,
+  "completion_tokens": 583,
+  "cached_at": "2026-11-18 23:54:54"
+}

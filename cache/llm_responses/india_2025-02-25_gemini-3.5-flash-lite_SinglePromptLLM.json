@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-02-25",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.03
+      }
+    ],
+    "strategy_rationale": "Given the widespread bearish momentum across the Indian market index constituents on this date, the portfolio prioritizes companies with strong return on equity (ROE), manageable debt-to-equity ratios, and attractive valuation metrics (P/E). TCS and INFY are heavily weighted due to robust ROEs and reasonable valuations despite near-term oversold technical conditions. ITC and ICICIBANK offer strong cash generation and solid fundamental buffers. BHARTIARTL is included as a neutral momentum play with positive relative 60-day performance. High volatility and excessive leverage assets like LT and HINDUNILVR are underweighted.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "HINDUNILVR.NS",
+      "SUNPHARMA.NS"
+    ],
+    "audit_log": "The quantitative agent highlighted widespread bearish trends and low RSI values, indicating an oversold market. The valuation agent pushed for IT and consumer goods stocks with high ROE (TCS at 45.6% and INFY at 29.9%). The risk management agent flagged high volatility in LT (35.2%) and elevated debt-to-equity, causing a severe reduction in its allocation. Consensus was reached by favoring fundamentally sound balance sheets and high profitability metrics while keeping cash and lower-beta defensives balanced to withstand continued downward pressure."
+  },
+  "prompt_tokens": 806,
+  "completion_tokens": 643,
+  "cached_at": "2026-11-18 23:50:09"
+}

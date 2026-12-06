@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2025-10-21",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The portfolio balances fundamentally strong, high-ROE compounders like TCS and HDFCBANK with bullish momentum leaders such as LT and BHARTIARTL. Conservative weightings are maintained for bearish or high-valuation names.",
+    "top_overweight": [
+      "TCS.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "INFY.NS",
+      "SUNPHARMA.NS"
+    ],
+    "audit_log": "Initial quantitative screening favored stocks with low leverage and robust ROE metrics. Valuation constraints were applied to high P/E stocks like HINDUNILVR and BHARTIARTL, tempering maximum possible weights. Technical indicators (RSI and trend) supported a moderate allocation to bullish breakout candidates like LT while restricting capital deployment into the bearish INFY."
+  },
+  "prompt_tokens": 796,
+  "completion_tokens": 500,
+  "cached_at": "2026-11-18 23:54:08"
+}

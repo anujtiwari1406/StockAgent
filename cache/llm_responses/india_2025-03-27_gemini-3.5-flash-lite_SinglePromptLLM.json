@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-03-27",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.15
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy heavily overweights strong bullish momentum leaders in the banking and telecom sectors (HDFCBANK, ICICIBANK, and BHARTIARTL) while maintaining a balanced exposure to defensive and large-cap stalwarts. Underweight positions are assigned to weaker technical performers such as INFY and LT due to negative momentum and elevated risk profiles.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "ICICIBANK.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "INFY.NS",
+      "LT.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The multi-agent debate prioritized technical trend strength and fundamental ROE stability. HDFCBANK and ICICIBANK were selected as core overweight positions given their robust bullish trends and high RSI levels supported by solid risk-adjusted volatility. BHARTIARTL was rewarded for positive 60-day momentum. INFY was assigned a low weight due to a bearish trend and high downward 60-day momentum. All weights sum precisely to 1.0."
+  },
+  "prompt_tokens": 802,
+  "completion_tokens": 576,
+  "cached_at": "2026-11-18 23:50:51"
+}

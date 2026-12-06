@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-08-13",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.03
+      }
+    ],
+    "strategy_rationale": "The strategy prioritizes high-ROE, bullish-trend IT sector stocks (TCS, INFY) due to their strong fundamentals and momentum. ICICIBANK and LT are favored for their strong momentum and solid ROE despite higher debt levels. Defensive positions are minimized in stocks showing bearish trends (HDFCBANK, HINDUNILVR, ITC) to avoid value traps in the current market environment.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "HDFCBANK.NS",
+      "HINDUNILVR.NS",
+      "ITC.NS"
+    ],
+    "audit_log": "The portfolio construction process involved a quantitative screening of ROE and momentum metrics. The IT sector was identified as the primary growth engine. Debate occurred regarding LT's high debt-to-equity ratio, but it was ultimately included due to its strong RSI and positive momentum. Bearish stocks were systematically underweight to preserve capital, with HDFCBANK receiving the lowest allocation due to its bearish trend and RSI near oversold levels."
+  },
+  "prompt_tokens": 796,
+  "completion_tokens": 577,
+  "cached_at": "2026-11-18 23:56:52"
+}

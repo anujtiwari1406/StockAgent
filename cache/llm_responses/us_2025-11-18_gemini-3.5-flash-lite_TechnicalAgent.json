@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-11-18",
+    "market": "us",
+    "macro_outlook": "Markets exhibit mixed technical setups with clear sector divergence. Bullish momentum persists in select leaders like GOOGL, JNJ, and XOM, while heavy weights like META and PG show structural weakness and bearish trends.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": 0.3,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with moderate RSI of 54.58, positive MACD of 4.087, and stable volatility of 16.0%."
+      },
+      {
+        "ticker": "MSFT",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Neutral to weak trend with oversold leaning RSI at 37.37, negative MACD of -4.108, and negative 60-day momentum."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral setup with high volatility of 45.9%, flat momentum, and RSI of 42.3 indicating lack of directional conviction."
+      },
+      {
+        "ticker": "AMZN",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "High volatility of 48.3% paired with negative 60-day momentum and a weak RSI of 40.49."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend, robust 60-day momentum of 37.4%, supportive MACD of 8.486, and healthy RSI of 60.97."
+      },
+      {
+        "ticker": "META",
+        "score": -0.9,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with severely oversold RSI at 24.7, deep negative MACD of -32.546, and weak 60-day momentum of -20.7%."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Stable, range-bound neutral trend with manageable volatility of 19.8% and flat near-term momentum."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend supported by low volatility of 16.8% and solid positive momentum, though approaching overbought conditions with an RSI of 75.31."
+      },
+      {
+        "ticker": "PG",
+        "score": -0.5,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend direction, negative MACD of -1.042, and negative 60-day momentum despite low volatility."
+      },
+      {
+        "ticker": "XOM",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend with positive MACD of 1.584, healthy RSI of 62.97, and steady 60-day momentum of 7.7%."
+      }
+    ],
+    "top_picks": [
+      "GOOGL",
+      "XOM",
+      "JNJ"
+    ],
+    "cautions": [
+      "META",
+      "MSFT",
+      "PG"
+    ]
+  },
+  "prompt_tokens": 642,
+  "completion_tokens": 916,
+  "cached_at": "2026-11-18 22:05:10"
+}

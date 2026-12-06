@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2025-11-06",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes momentum and quality, favoring stocks with bullish trends (RELIANCE, LT, SUNPHARMA, BHARTIARTL) while maintaining defensive exposure through high-ROE, low-debt names like TCS and INFY. We have reduced exposure to ICICIBANK and HINDUNILVR due to bearish trends and high valuation concerns respectively.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "ICICIBANK.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The investment committee debated the trade-off between high-momentum stocks and value-oriented stocks. Technical analysts pushed for higher weights in RELIANCE and BHARTIARTL due to strong RSI and positive 60d momentum. Fundamental analysts argued for higher allocation to TCS and INFY due to superior ROE and manageable debt levels. A consensus was reached to balance the portfolio by overweighting the momentum leaders while keeping a core base in high-ROE IT stocks. ICICIBANK was penalized for its low RSI and negative momentum, while HINDUNILVR was trimmed due to its high P/E ratio relative to its current trend."
+  },
+  "prompt_tokens": 803,
+  "completion_tokens": 594,
+  "cached_at": "2026-11-18 23:54:15"
+}

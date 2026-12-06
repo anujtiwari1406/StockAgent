@@ -1,0 +1,43 @@
+{
+  "response": {
+    "date": "2025-07-10",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.2
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy focuses on a balanced mix of strong bullish momentum and solid fundamentals. RELIANCE.NS and HDFCBANK.NS exhibit strong bullish trends and robust positive momentum. INFY.NS offers exceptional ROE with reasonable valuation. ITC.NS provides a stable defensive position with low volatility and high ROE. BHARTIARTL.NS captures upside exposure despite higher volatility, while underweights are assigned to bearish or overvalued peers.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "HDFCBANK.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "SUNPHARMA.NS",
+      "TCS.NS",
+      "ICICIBANK.NS"
+    ],
+    "audit_log": "The multi-agent committee debated technical trends, valuation multiples, and historical ROE. Consensus was reached to overweight stocks with positive momentum and clean balance sheets (RELIANCE.NS, HDFCBANK.NS, INFY.NS), while entirely avoiding or underweighting bearish names such as TCS.NS, ICICIBANK.NS, and SUNPHARMA.NS due to weak momentum or excessive valuations. Total weights sum strictly to 1.0."
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 456,
+  "cached_at": "2026-11-18 23:52:45"
+}

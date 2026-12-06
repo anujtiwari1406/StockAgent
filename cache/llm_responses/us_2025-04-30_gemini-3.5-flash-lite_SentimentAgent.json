@@ -1,0 +1,79 @@
+{
+  "response": {
+    "role": "Financial Sentiment and News Intelligence Analyst",
+    "date": "2025-04-30",
+    "market": "us",
+    "macro_outlook": "Neutral market conditions prevailing with stable media sentiment across major equities.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Routine market update indicating stable ongoing performance."
+      },
+      {
+        "ticker": "AMZN",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "META",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "PG",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      },
+      {
+        "ticker": "XOM",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "General market update with balanced news sentiment."
+      }
+    ],
+    "top_picks": [
+      "NVDA"
+    ],
+    "cautions": [
+      "High volatility in broader market updates"
+    ]
+  },
+  "prompt_tokens": 298,
+  "completion_tokens": 607,
+  "cached_at": "2026-11-18 21:41:32"
+}

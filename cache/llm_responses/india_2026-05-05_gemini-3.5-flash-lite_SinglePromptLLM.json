@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2026-05-05",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes defensive stability and quality fundamentals in a mixed-trend market. ITC and RELIANCE are favored for their neutral-to-positive momentum and solid ROE. TCS and INFY, despite bearish trends, are included at moderate weights due to their high ROE and attractive valuation multiples (P/E), suggesting a value-play opportunity. HINDUNILVR is included for its bullish trend and low debt profile. High-debt entities like LT and BHARTIARTL are capped to mitigate volatility risk.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "BHARTIARTL.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The investment committee debated the inclusion of bearish-trend tech stocks (TCS, INFY). The consensus was to treat these as value-entry points given their strong ROE metrics. Defensive stocks like ITC and HINDUNILVR were prioritized to hedge against market volatility. Debt-to-equity ratios were a primary filter, leading to the underweighting of LT and BHARTIARTL due to high leverage concerns. The final allocation balances momentum-based opportunities (RELIANCE, SUNPHARMA) with fundamental value anchors."
+  },
+  "prompt_tokens": 805,
+  "completion_tokens": 602,
+  "cached_at": "2026-11-18 23:55:54"
+}

@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-07-24",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio emphasizes strong bullish momentum stocks with solid fundamentals, overweighting top banking and tech performers like HDFCBANK and ICICIBANK, while maintaining lower exposure to bearish and overvalued names.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "ICICIBANK.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "TCS.NS",
+      "ITC.NS",
+      "LT.NS"
+    ],
+    "audit_log": "Agent discussion highlighted strong bullish trends in HDFCBANK and ICICIBANK supported by good momentum and manageable debt-to-equity ratios. INFY offers attractive valuation with strong ROE. Bearish or overextended names such as TCS, LT, and ITC were trimmed to limit downside risk."
+  },
+  "prompt_tokens": 802,
+  "completion_tokens": 508,
+  "cached_at": "2026-11-18 23:53:01"
+}

@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2025-06-12",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-conviction technology and banking leaders that align with both technical momentum and fundamental growth expectations, while balancing defensive stability through ITC and reducing exposure to overvalued consumer staples and high-debt industrials.",
+    "top_overweight": [
+      "INFY.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "SUNPHARMA.NS"
+    ],
+    "audit_log": "The deliberation process reconciled the Technical Agent's preference for momentum with the Fundamental Agent's focus on balance sheet quality. We resolved the conflict regarding consumer staples by underweighting HINDUNILVR.NS due to fundamental overvaluation concerns, while maintaining a moderate position in ITC.NS to satisfy the Sentiment Agent's preference for stability. Capital-intensive sectors like LT.NS and BHARTIARTL.NS were capped at 8% to mitigate leverage risks identified by the Fundamental Agent. The core of the portfolio (30% combined) is anchored in INFY.NS and HDFCBANK.NS, as these assets were the only ones to receive positive consensus across both technical and fundamental reports. The final allocation ensures a diversified risk profile during this period of market consolidation."
+  },
+  "prompt_tokens": 501,
+  "completion_tokens": 596,
+  "cached_at": "2026-11-19 00:06:59"
+}

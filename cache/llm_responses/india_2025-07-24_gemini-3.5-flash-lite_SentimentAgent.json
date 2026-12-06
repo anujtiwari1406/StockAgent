@@ -1,0 +1,80 @@
+{
+  "response": {
+    "role": "Financial Sentiment and News Intelligence Analyst",
+    "date": "2025-07-24",
+    "market": "india",
+    "macro_outlook": "The Indian market is currently exhibiting a period of consolidation with neutral sentiment across major large-cap indices. While general market updates dominate the news cycle, specific sector-based optimism is emerging in consumer goods and diversified conglomerates.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "News flow is limited to routine market updates with no significant catalysts or negative developments."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Sentiment remains neutral as news coverage is restricted to standard market updates."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Lack of specific news flow results in a neutral sentiment rating."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates provide no actionable sentiment shift."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "No material news or sentiment drivers identified beyond general market tracking."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Market updates indicate stable but stagnant news sentiment."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Positive operational performance reports and institutional analyst support indicate a bullish outlook."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Standard market updates reflect no significant change in investor sentiment."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "News sentiment is neutral with no specific company-level developments."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine coverage indicates no immediate catalysts for price movement."
+      }
+    ],
+    "top_picks": [
+      "ITC.NS"
+    ],
+    "cautions": [
+      "Market-wide stagnation due to lack of high-impact news catalysts",
+      "Over-reliance on routine market updates for major large-cap stocks"
+    ]
+  },
+  "prompt_tokens": 420,
+  "completion_tokens": 731,
+  "cached_at": "2026-11-19 00:08:58"
+}

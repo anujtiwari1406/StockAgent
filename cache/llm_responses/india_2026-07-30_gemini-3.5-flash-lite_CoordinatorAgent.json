@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-07-30",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.14
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.14
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.07
+      }
+    ],
+    "strategy_rationale": "The portfolio balances high-momentum financial leaders with defensive, fundamentally sound IT and FMCG stocks to navigate current market neutrality and technical exhaustion in overbought sectors.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "ITC.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The CIO synthesized conflicting data by prioritizing ICICIBANK.NS for its strong technical momentum and ITC.NS for its fundamental stability and positive sentiment. TCS.NS and INFY.NS were allocated moderately to capture fundamental quality despite technical overbought warnings. HINDUNILVR.NS and LT.NS were underweight due to concurrent technical and fundamental cautions. The portfolio was rebalanced to ensure a neutral-to-defensive posture, reflecting the lack of clear macro catalysts while maintaining exposure to high-conviction growth names."
+  },
+  "prompt_tokens": 589,
+  "completion_tokens": 548,
+  "cached_at": "2026-11-19 00:23:59"
+}

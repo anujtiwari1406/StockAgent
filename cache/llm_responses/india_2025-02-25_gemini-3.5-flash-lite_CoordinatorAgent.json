@@ -1,0 +1,64 @@
+{
+  "response": {
+    "date": "2025-02-25",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.14
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.12
+      }
+    ],
+    "strategy_rationale": "The strategy adopts a defensive-growth posture, prioritizing high-conviction fundamental picks (IT and ITC) while leveraging technical resilience in telecom. We mitigate broad market bearishness by underweighting overvalued consumer staples and capital-intensive industrials, while maintaining core exposure to financials for stability.",
+    "top_overweight": [
+      "ITC.NS",
+      "TCS.NS",
+      "INFY.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "SUNPHARMA.NS"
+    ],
+    "audit_log": "The deliberation process reconciled the Technical Agent's bearish outlook with the Fundamental Agent's growth-oriented view by favoring assets that offer both fundamental value and relative technical strength. We resolved the conflict regarding IT stocks (TCS/INFY) by acknowledging their fundamental strength despite technical caution, opting for a moderate overweight. ITC was prioritized due to consensus across sentiment and fundamental agents. LT and HINDUNILVR were assigned lower weights due to consistent negative signals from both technical and fundamental reviews. The final allocation balances defensive yield (ITC) with growth (IT) and tactical momentum (BHARTIARTL) to navigate the current consolidation phase."
+  },
+  "prompt_tokens": 505,
+  "completion_tokens": 601,
+  "cached_at": "2026-11-19 00:02:29"
+}

@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2026-05-28",
+    "market": "us",
+    "macro_outlook": "US equity markets show mixed technical momentum with strong leadership in select mega-cap growth stocks like AAPL and AMZN, while defensive and cyclical names exhibit consolidation or mild bearish trends.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": 0.65,
+        "signal": "HOLD",
+        "key_rationale": "Strong bullish trend and positive momentum, but high RSI of 80.03 indicates overbought conditions with high mean-reversion risk."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.55,
+        "signal": "BUY",
+        "key_rationale": "Solid bullish trend with healthy RSI at 59.88, positive MACD, and moderate volatility."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with moderate RSI and positive MACD, though high volatility of 40.3% requires caution."
+      },
+      {
+        "ticker": "AMZN",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Robust bullish trend supported by strong 60d momentum (26.4%), favorable RSI (64.4), and positive MACD."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.4,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend structure despite strong 60d momentum and MACD, counterbalanced by elevated volatility."
+      },
+      {
+        "ticker": "META",
+        "score": -0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with negative MACD and negative 60-day momentum, signaling lack of immediate upside catalyst."
+      },
+      {
+        "ticker": "JPM",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Neutral-to-weak trend with RSI below 50 and negative MACD indicating fading relative strength."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Low volatility defensive profile with neutral trend and flat momentum indicators."
+      },
+      {
+        "ticker": "PG",
+        "score": 0.25,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend structure with balanced RSI and steady volatility, offering a stable technical entry despite negative past momentum."
+      },
+      {
+        "ticker": "XOM",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with weak RSI (41.66), negative MACD, and high realized volatility pointing to further downside risk."
+      }
+    ],
+    "top_picks": [
+      "AMZN",
+      "MSFT",
+      "PG"
+    ],
+    "cautions": [
+      "AAPL",
+      "XOM"
+    ]
+  },
+  "prompt_tokens": 639,
+  "completion_tokens": 797,
+  "cached_at": "2026-11-18 23:32:20"
+}

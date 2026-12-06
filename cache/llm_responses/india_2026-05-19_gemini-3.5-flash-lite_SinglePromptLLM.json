@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-05-19",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.17
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.04
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes stocks with bullish trends and strong momentum (ITC, SUNPHARMA, BHARTIARTL) while maintaining defensive exposure through high-ROE, low-debt IT names (INFY, TCS). We underweight high-debt, bearish-trending financials and industrials to mitigate volatility risk in a cooling market.",
+    "top_overweight": [
+      "ITC.NS",
+      "SUNPHARMA.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "HDFCBANK.NS",
+      "LT.NS",
+      "RELIANCE.NS"
+    ],
+    "audit_log": "The investment committee debated the merits of value vs. momentum. The technical team pushed for higher weight in bullish stocks (ITC, SUNPHARMA) to capture alpha. The risk management team flagged the high debt-to-equity ratios of LT and RELIANCE, leading to a reduction in their weights. TCS and INFY were selected for their superior ROE and valuation metrics despite bearish/neutral trends, providing a stable core. Consensus was reached to favor low-debt, high-ROE companies to hedge against potential market instability."
+  },
+  "prompt_tokens": 804,
+  "completion_tokens": 580,
+  "cached_at": "2026-11-18 23:56:01"
+}

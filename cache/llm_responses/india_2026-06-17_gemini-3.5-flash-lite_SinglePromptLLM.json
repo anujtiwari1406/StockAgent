@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-06-17",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.11
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.08
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy focuses on high-quality cash-generating leaders with robust return on equity (ROE) and favorable momentum profiles, balanced by defensive exposure. LT.NS and ICICIBANK.NS receive higher allocations due to strong bullish/neutral momentum and solid technical positioning, whereas TCS.NS is down-weighted given its bearish trend.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "LT.NS",
+      "INFY.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "TCS.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "Agent debate centered around high P/E multiples in pharma and telecom versus fundamental strength. Valuation agent favored INFY due to attractive P/E (14.76) and high ROE (29.9%). Technical agent advocated for LT.NS and ICICIBANK.NS due to strong 60-day momentum and bullish/resilient trends. Risk management successfully trimmed TCS.NS due to bearish trend and negative momentum."
+  },
+  "prompt_tokens": 797,
+  "completion_tokens": 570,
+  "cached_at": "2026-11-18 23:56:16"
+}

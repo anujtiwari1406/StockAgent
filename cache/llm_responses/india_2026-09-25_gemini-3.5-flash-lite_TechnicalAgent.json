@@ -1,0 +1,81 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2026-09-25",
+    "market": "india",
+    "macro_outlook": "The Indian market is currently exhibiting broad-based bearish momentum across major large-cap indices, with most stocks trading below key moving averages and showing negative MACD divergence. RSI levels are approaching oversold territory for several names, suggesting potential for short-term mean reversion, but trend strength remains weak.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": -0.4,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend with RSI at 37.4; approaching oversold but lacks bullish momentum to justify entry."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Weak trend, RSI at 32.26, and high volatility (28.9%) indicate significant downside pressure."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with RSI at 55.91 and positive MACD; showing relative resilience compared to peers."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "RSI at 30.04 and high volatility suggest a breakdown in momentum; bearish trend persists."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": -0.8,
+        "signal": "SELL",
+        "key_rationale": "RSI at 29.36 indicates oversold conditions, but the strong bearish trend and negative MACD signal further downside risk."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.5,
+        "signal": "HOLD",
+        "key_rationale": "Significant negative 60d momentum (-11.7%) and bearish trend; currently in a downtrend channel."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with RSI at 52.21; volatility is high, but price action is stabilizing."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": -0.3,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend but RSI at 43.8 is not yet oversold; wait for a trend reversal signal."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.3,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend with moderate volatility; currently lacks a catalyst for a trend reversal."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": -0.5,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend and high volatility (28.5%) with negative momentum; technicals remain weak."
+      }
+    ],
+    "top_picks": [
+      "HDFCBANK.NS",
+      "ITC.NS"
+    ],
+    "cautions": [
+      "High realized volatility in TCS.NS and INFY.NS suggests elevated risk of further price gaps.",
+      "Broad market bearishness indicates that mean-reversion trades are high-risk until MACD crosses positive."
+    ]
+  },
+  "prompt_tokens": 680,
+  "completion_tokens": 879,
+  "cached_at": "2026-11-19 00:26:16"
+}

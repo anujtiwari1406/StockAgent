@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-07-30",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.09
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy focuses on high ROE, favorable technical momentum, and manageable volatility. Strong overweight positions are assigned to IT and private banking leaders like ICICIBANK.NS and TCS.NS due to bullish trends and robust fundamentals. Defensive allocation is provided by ITC.NS and INFY.NS, while bearish or high P/E/low ROE stocks like HINDUNILVR.NS and RELIANCE.NS are underweighted.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "RELIANCE.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The quantitative agent highlighted strong profitability in TCS (ROE 45.6%) and INFY (ROE 29.9%). The risk agent flagged high debt in LT and high volatility in HINDUNILVR, leading to trimmed weights. Consensus was reached on overweighting ICICIBANK given its 12.1% 60-day momentum and low volatility. Weights were normalized to sum exactly to 1.0."
+  },
+  "prompt_tokens": 797,
+  "completion_tokens": 592,
+  "cached_at": "2026-11-18 23:56:45"
+}

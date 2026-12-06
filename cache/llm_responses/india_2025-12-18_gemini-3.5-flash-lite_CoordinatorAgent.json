@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2025-12-18",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.06
+      }
+    ],
+    "strategy_rationale": "The strategy prioritizes high-growth IT services (TCS, INFY) due to fundamental earnings strength and technical momentum, while maintaining a defensive core in ITC to capture sentiment-driven stability. We underweight capital-intensive and overvalued sectors like HINDUNILVR and LT to mitigate valuation risks.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The Technical and Fundamental agents converged on IT sector strength, leading to a combined 36% allocation in TCS and INFY. A conflict arose regarding HINDUNILVR; the Technical agent suggested a mean-reversion play, but the Fundamental agent highlighted stretched valuations, leading to a cautious underweight position. ITC was elevated to 12% to satisfy the Sentiment agent's preference for stability during the current market consolidation phase. Banking stocks (HDFCBANK, ICICIBANK) were kept at neutral market weights to balance growth exposure with systemic stability. The final weights were adjusted to ensure a total sum of 1.0, prioritizing high-conviction IT growth over defensive consumer staples."
+  },
+  "prompt_tokens": 515,
+  "completion_tokens": 592,
+  "cached_at": "2026-11-19 00:15:32"
+}

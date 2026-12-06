@@ -1,0 +1,65 @@
+{
+  "response": {
+    "date": "2025-05-29",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.14
+      }
+    ],
+    "strategy_rationale": "The portfolio balances fundamental quality metrics such as ROE and P/E valuation with momentum and technical indicators. Financial leaders like ICICIBANK and HDFCBANK are overweighted due to solid momentum and stability. BHARTIARTL and LT are favored for strong bullish trends and robust structural growth despite higher leverage. SUNPHARMA is underweighted due to a bearish trend and high valuation multiples.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "BHARTIARTL.NS",
+      "LT.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "SUNPHARMA.NS",
+      "HINDUNILVR.NS",
+      "INFY.NS",
+      "TCS.NS"
+    ],
+    "audit_log": "The quantitative evaluation agent emphasized high ROE and reasonable valuations, prioritizing TCS, INFY, and ITC for value stability. The technical trading agent highlighted bullish momentum in ICICIBANK, LT, BHARTIARTL, and INFY, pushing for overweight positions in top trend performers. The risk management agent vetoed large concentrations in high volatility or bearish names like SUNPHARMA. Conflict resolution resulted in a blended allocation emphasizing liquid banking and telecommunication leaders while scaling back underperforming technical setups."
+  },
+  "prompt_tokens": 808,
+  "completion_tokens": 608,
+  "cached_at": "2026-11-18 23:51:36"
+}

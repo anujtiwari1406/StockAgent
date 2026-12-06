@@ -1,0 +1,66 @@
+{
+  "response": {
+    "date": "2025-02-18",
+    "market": "us",
+    "allocations": [
+      {
+        "ticker": "AAPL",
+        "weight": 0.1
+      },
+      {
+        "ticker": "MSFT",
+        "weight": 0.05
+      },
+      {
+        "ticker": "NVDA",
+        "weight": 0.05
+      },
+      {
+        "ticker": "AMZN",
+        "weight": 0.15
+      },
+      {
+        "ticker": "GOOGL",
+        "weight": 0.15
+      },
+      {
+        "ticker": "META",
+        "weight": 0.2
+      },
+      {
+        "ticker": "JPM",
+        "weight": 0.15
+      },
+      {
+        "ticker": "JNJ",
+        "weight": 0.05
+      },
+      {
+        "ticker": "PG",
+        "weight": 0.05
+      },
+      {
+        "ticker": "XOM",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The allocation strategy balances strong bullish momentum leaders like META and JPM with fundamentally sound value picks such as GOOGL and AMZN. Defensive tech giants like AAPL receive stable baseline weight, while weaker technical names like MSFT and NVDA are underweighted due to bearish or sluggish 60d momentum. Defensive positions in JNJ, PG, and XOM are kept minimal to control volatility.",
+    "top_overweight": [
+      "META",
+      "GOOGL",
+      "AMZN",
+      "JPM"
+    ],
+    "top_underweight": [
+      "MSFT",
+      "NVDA",
+      "JNJ",
+      "PG",
+      "XOM"
+    ],
+    "audit_log": "The quantitative committee evaluated technical indicators (RSI, Trend, 60d Momentum), valuation metrics (P/E, ROE), and volatility. META was heavily favored due to strong bullish trend, high momentum (27.8%), and reasonable P/E. JPM demonstrated robust bullish momentum and solid banking fundamentals. AMZN and GOOGL offered attractive valuations with decent momentum profiles. MSFT and NVDA were trimmed following bearish or negative 60-day momentum readings. Total weights sum strictly to 1.0."
+  },
+  "prompt_tokens": 770,
+  "completion_tokens": 568,
+  "cached_at": "2026-11-18 20:43:05"
+}

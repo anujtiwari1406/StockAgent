@@ -1,0 +1,7 @@
+Market,CVaR Confidence Level,Cumulative Return (%),Annualized Volatility (%),Sharpe Ratio,Max Drawdown (%),Guardrail Intervention Rate (%)
+INDIA,0.9,-18.06,13.21,-1.097,25.07,8.7
+INDIA,0.95,-18.09,13.22,-1.097,25.07,4.3
+INDIA,0.99,-18.23,13.23,-1.103,25.19,0.0
+US,0.9,42.31,16.31,1.068,21.73,78.3
+US,0.95,43.44,15.83,1.134,21.44,87.0
+US,0.99,34.35,16.35,0.834,22.18,84.8

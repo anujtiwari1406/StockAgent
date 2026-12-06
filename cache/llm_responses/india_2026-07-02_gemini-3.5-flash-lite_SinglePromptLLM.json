@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-07-02",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.16
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.14
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.04
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes momentum and bullish trend indicators while balancing valuation metrics. ICICIBANK and SUNPHARMA are favored for their strong momentum and favorable technical setups. Defensive stability is provided by ITC and HINDUNILVR due to low volatility and strong ROE. IT sector stocks (TCS, INFY) are underweight due to bearish trends and high volatility, while LT is limited by high debt-to-equity ratios.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "SUNPHARMA.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "INFY.NS",
+      "TCS.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The investment committee debated the weightings of IT vs. Financials. The consensus was to reduce exposure to IT (TCS, INFY) due to negative 60-day momentum and bearish trends. Financials (ICICIBANK, HDFCBANK) were prioritized for their bullish momentum and strong market positioning. SUNPHARMA was selected as a core holding due to its exceptionally low volatility and strong upward trend. LT was capped due to significant leverage concerns despite neutral technicals. The final allocation ensures a diversified risk profile with a tilt toward high-momentum, high-ROE assets."
+  },
+  "prompt_tokens": 799,
+  "completion_tokens": 616,
+  "cached_at": "2026-11-18 23:56:22"
+}

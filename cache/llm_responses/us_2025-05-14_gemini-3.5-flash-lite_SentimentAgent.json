@@ -1,0 +1,79 @@
+{
+  "response": {
+    "role": "Financial Sentiment and News Intelligence Analyst",
+    "date": "2025-05-14",
+    "market": "us",
+    "macro_outlook": "Neutral overall market sentiment driven by standard periodic updates and balanced cross-sector performance.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Stable sentiment with ongoing background interest in semiconductor trends."
+      },
+      {
+        "ticker": "AMZN",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "META",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "PG",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      },
+      {
+        "ticker": "XOM",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Routine market updates show no distinct directional catalysts."
+      }
+    ],
+    "top_picks": [
+      "NVDA"
+    ],
+    "cautions": [
+      "Lack of strong positive catalysts across major large-cap equities indicates potential range-bound trading."
+    ]
+  },
+  "prompt_tokens": 298,
+  "completion_tokens": 633,
+  "cached_at": "2026-11-18 21:43:00"
+}

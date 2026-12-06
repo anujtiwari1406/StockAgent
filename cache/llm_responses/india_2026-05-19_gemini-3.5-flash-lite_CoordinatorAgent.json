@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-05-19",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The strategy balances fundamental strength in IT services with the technical resilience of defensive sectors. We prioritize ITC due to its consensus support across all three agents, while hedging against technical weakness in banking by keeping those weights at a minimum.",
+    "top_overweight": [
+      "ITC.NS",
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HDFCBANK.NS",
+      "ICICIBANK.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The deliberation process involved resolving the conflict between the Fundamental agent's preference for IT (TCS, INFY) and the Technical agent's caution regarding the broader market. We resolved this by overweighting IT for long-term fundamental value while respecting the Technical agent's warning on financials by underweighting HDFCBANK and ICICIBANK. ITC was selected as the anchor position due to its unique convergence of technical resilience and fundamental stability. The sentiment of market stagnation led to a defensive tilt, favoring established cash-flow generators over high-beta capital-intensive stocks like LT."
+  },
+  "prompt_tokens": 512,
+  "completion_tokens": 566,
+  "cached_at": "2026-11-19 00:21:12"
+}

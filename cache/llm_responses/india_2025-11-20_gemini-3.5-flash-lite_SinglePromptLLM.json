@@ -1,0 +1,65 @@
+{
+  "response": {
+    "date": "2025-11-20",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy emphasizes strong bullish trends, solid momentum, and high ROE values while carefully managing valuation and volatility risks. Overweight allocations are given to robust large-caps like TCS and RELIANCE due to impressive fundamental backing and technical momentum, whereas bearish and high P/E laggards like HINDUNILVR are heavily underweighted.",
+    "top_overweight": [
+      "TCS.NS",
+      "RELIANCE.NS",
+      "HDFCBANK.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "SUNPHARMA.NS",
+      "ICICIBANK.NS",
+      "ITC.NS"
+    ],
+    "audit_log": "The multi-agent debate began with the valuation agent raising concerns regarding high P/E multiples on stocks like HINDUNILVR (44.25) and SUNPHARMA (40.95), advocating for strict weight caps. Conversely, the momentum and technical agents strongly supported overweighting RELIANCE and LT due to strong 60-day momentum and bullish RSI levels. The risk management agent intervened to trim excessive exposure in high debt-to-equity constituents while favoring stable leaders like TCS and INFY for their exceptional ROEs and moderate valuations. Consensus was reached by balancing momentum leaders with fundamentally sound, lower-volatility anchors."
+  },
+  "prompt_tokens": 803,
+  "completion_tokens": 632,
+  "cached_at": "2026-11-18 23:54:24"
+}

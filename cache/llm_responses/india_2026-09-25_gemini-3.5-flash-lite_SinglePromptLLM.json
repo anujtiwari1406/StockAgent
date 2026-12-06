@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-09-25",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.03
+      }
+    ],
+    "strategy_rationale": "The strategy prioritizes high ROE and low debt-to-equity ratios amidst a broad market bearish trend. TCS and INFY are favored for their strong fundamentals and attractive P/E ratios despite current technical weakness. ITC and HDFCBANK are selected for their neutral trend status, providing defensive stability. High-debt companies like LT and BHARTIARTL are minimized to reduce risk in a volatile environment.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "BHARTIARTL.NS",
+      "RELIANCE.NS"
+    ],
+    "audit_log": "The investment committee debated the merits of 'buying the dip' on oversold stocks versus 'quality-first' selection. Technical analysts argued for waiting for trend reversals, while fundamental analysts pushed for accumulation of high-ROE stocks (TCS/INFY) at current depressed valuations. A consensus was reached to overweight low-debt, high-ROE stocks to mitigate downside risk while maintaining exposure to the banking sector for potential recovery. Conflict regarding high-P/E stocks like HINDUNILVR and SUNPHARMA was resolved by assigning them lower weights due to valuation concerns."
+  },
+  "prompt_tokens": 794,
+  "completion_tokens": 601,
+  "cached_at": "2026-11-18 23:57:19"
+}

@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-04-30",
+    "market": "us",
+    "macro_outlook": "US equity markets exhibit neutral trend structures across major mega-caps with negative 60-day momentum, indicating a choppy consolidation or corrective phase. Technical indicators suggest subdued directional conviction with mixed MACD readings and moderate to high realized volatilities.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": 0.05,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend, mid-range RSI at 54.2, and negative MACD offset by high volatility and slight upward short-term consolidation."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.25,
+        "signal": "BUY",
+        "key_rationale": "Neutral trend with a positive MACD (1.232) and healthy RSI of 57.59, showing relative strength compared to peers despite negative 60d momentum."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with high volatility (93.4%) and negative MACD, balancing neutral RSI of 50.41 and lagging momentum."
+      },
+      {
+        "ticker": "AMZN",
+        "score": -0.35,
+        "signal": "SELL",
+        "key_rationale": "Significant negative 60d momentum (-23.8%), weak MACD (-2.689), and neutral trend pointing to continued downward pressure."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Deeply negative 60-day momentum (-23.0%) and negative MACD despite flat neutral RSI near 50.6."
+      },
+      {
+        "ticker": "META",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Severe negative MACD (-12.567) and heavy negative momentum (-22.0%) highlight persistent downside risk despite neutral RSI."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.2,
+        "signal": "BUY",
+        "key_rationale": "Positive MACD (1.219) and RSI at 56.34 demonstrate constructive technical positioning relative to other constituents."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Low realized volatility (25.4%) and positive 60d momentum (2.6%) provide defensive stability, though MACD is slightly negative."
+      },
+      {
+        "ticker": "PG",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend classification, softening RSI (45.94), and negative MACD suggest lack of immediate upside catalyst."
+      },
+      {
+        "ticker": "XOM",
+        "score": -0.25,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with RSI below 50 (44.25) and negative MACD pointing to ongoing downward mean-reversion."
+      }
+    ],
+    "top_picks": [
+      "MSFT",
+      "JPM"
+    ],
+    "cautions": [
+      "AMZN",
+      "GOOGL",
+      "META"
+    ]
+  },
+  "prompt_tokens": 640,
+  "completion_tokens": 883,
+  "cached_at": "2026-11-18 21:40:23"
+}

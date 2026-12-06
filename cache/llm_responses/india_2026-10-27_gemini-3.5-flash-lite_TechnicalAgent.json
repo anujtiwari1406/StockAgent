@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2026-10-27",
+    "market": "india",
+    "macro_outlook": "The Indian market exhibits mixed technical signals with a prevailing bearish bias among large-cap constituents. Momentum is largely negative, and several key stocks are struggling to maintain support levels, suggesting a cautious approach until trend reversals are confirmed by MACD crossovers.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with negative momentum and MACD below zero; RSI indicates no immediate oversold condition."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend with positive momentum and MACD; RSI approaching overbought territory but currently showing strong relative strength."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend confirmed by negative MACD and weak momentum; RSI indicates downward pressure."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Neutral-to-bullish momentum with positive MACD; RSI is healthy, suggesting potential for further upside."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with positive MACD; lacks strong directional momentum to justify a clear buy."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.8,
+        "signal": "SELL",
+        "key_rationale": "Strong bearish trend with significant negative momentum and MACD; RSI is weak."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": -0.4,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend with negative momentum; RSI is neutral, suggesting consolidation rather than immediate breakdown."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": -0.5,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with deep negative MACD and weak momentum; low volatility suggests lack of buying interest."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Persistent bearish trend with significant negative momentum and MACD; low volatility indicates a lack of recovery catalysts."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.3,
+        "signal": "BUY",
+        "key_rationale": "Neutral trend with positive MACD and RSI nearing overbought; momentum is stabilizing."
+      }
+    ],
+    "top_picks": [
+      "TCS.NS",
+      "INFY.NS",
+      "BHARTIARTL.NS"
+    ],
+    "cautions": [
+      "HINDUNILVR.NS",
+      "SUNPHARMA.NS",
+      "HDFCBANK.NS"
+    ]
+  },
+  "prompt_tokens": 676,
+  "completion_tokens": 817,
+  "cached_at": "2026-11-19 00:27:23"
+}

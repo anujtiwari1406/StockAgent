@@ -1,0 +1,80 @@
+{
+  "response": {
+    "role": "Financial Sentiment and News Intelligence Analyst",
+    "date": "2025-09-22",
+    "market": "india",
+    "macro_outlook": "The Indian market is currently exhibiting a neutral, consolidation-heavy sentiment with limited idiosyncratic news flow for most large-cap constituents, suggesting a wait-and-see approach by institutional investors.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Lack of significant news flow; price action remains driven by broader market indices."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral sentiment; no new catalysts identified in recent reporting."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Trading in line with sector trends; no specific developments impacting valuation."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Stable outlook with no material news to shift current market positioning."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Market updates indicate standard performance without significant volatility drivers."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral sentiment; current news flow is purely informational."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Positive operational performance reports and sustained institutional confidence support a bullish outlook."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "No new project wins or strategic updates reported; maintaining current stance."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Standard market updates; no specific regulatory or product news."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral sentiment; trading reflects general sector stability."
+      }
+    ],
+    "top_picks": [
+      "ITC.NS"
+    ],
+    "cautions": [
+      "General market stagnation across large-cap stocks",
+      "Lack of fresh catalysts for major index drivers"
+    ]
+  },
+  "prompt_tokens": 420,
+  "completion_tokens": 715,
+  "cached_at": "2026-11-19 00:10:54"
+}

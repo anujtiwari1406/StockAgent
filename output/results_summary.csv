@@ -1,0 +1,13 @@
+Market,Strategy,Cumulative Return (%),CAGR (%),Annualized Volatility (%),Sharpe Ratio,Sortino Ratio,Max Drawdown (%),Calmar Ratio,Avg Turnover per Rebalance,Total Transaction Cost ($),Guardrail Intervention Rate (%),Mean L1 Adjustment,LLM API Calls,Total Tokens
+INDIA,EqualWeight_1N,-11.66,-6.66,12.67,-0.842,-0.852,20.41,-0.326,0.048,21.67,0.0,0.0,0,0
+INDIA,Index_BuyHold,-2.91,-1.63,13.22,-0.426,-0.432,15.56,-0.105,0.0,0.0,0.0,0.0,0,0
+INDIA,Rolling_Markowitz_MVO,-12.14,-6.94,13.73,-0.797,-0.803,25.39,-0.274,0.43,186.94,0.0,0.0,0,0
+INDIA,SinglePrompt_LLM,-25.97,-15.4,14.07,-1.379,-1.327,32.35,-0.476,0.449,184.06,0.0,0.0,46,64204
+INDIA,MultiAgent_NoGuardrail,-18.23,-10.59,13.23,-1.103,-1.112,25.19,-0.42,0.223,95.81,0.0,0.0,184,240962
+INDIA,MultiAgent_With_CVaR_Guardrail,-18.09,-10.51,13.22,-1.097,-1.107,25.07,-0.419,0.222,95.12,4.3,0.0589,184,240962
+US,EqualWeight_1N,44.92,22.65,16.45,1.134,1.158,18.96,1.194,0.06,31.65,0.0,0.0,0,0
+US,Index_BuyHold,29.16,15.12,16.38,0.679,0.675,18.9,0.8,0.0,0.0,0.0,0.0,0,0
+US,Rolling_Markowitz_MVO,40.09,20.38,13.97,1.172,1.146,19.47,1.047,0.389,212.32,0.0,0.0,0,0
+US,SinglePrompt_LLM,30.41,15.73,18.03,0.651,0.654,22.2,0.709,0.372,203.33,0.0,0.0,46,60399
+US,MultiAgent_NoGuardrail,34.01,17.48,18.4,0.733,0.728,22.18,0.788,0.275,145.2,0.0,0.0,184,225399
+US,MultiAgent_With_CVaR_Guardrail,43.44,21.96,15.83,1.134,1.158,21.44,1.024,0.255,135.05,87.0,0.4071,184,225399

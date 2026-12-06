@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-06-12",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.02
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy balances strong bullish momentum names (Reliance and Infosys) with robust foundational holdings in financial services and consumer goods. Stocks exhibiting bearish trends or excessive leverage relative to returns (such as Sun Pharma and high D/E companies) are heavily underweighted to control systemic risk.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "INFY.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "SUNPHARMA.NS",
+      "BHARTIARTL.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The multi-agent evaluation highlighted INFY.NS for its stellar ROE (29.9%), attractive P/E (14.76), and strong bullish RSI (62.23), making it a core overweight pick alongside RELIANCE.NS, which showcases solid 60-day momentum (15.5%). Conversely, SUNPHARMA.NS faced strict penalties from the risk agent due to a bearish trend, elevated P/E (40.95), and stagnant momentum. LT.NS and BHARTIARTL.NS were capped due to elevated debt-to-equity ratios exceeding 100%. Final weights were adjusted to sum strictly to 1.0."
+  },
+  "prompt_tokens": 805,
+  "completion_tokens": 617,
+  "cached_at": "2026-11-18 23:52:29"
+}

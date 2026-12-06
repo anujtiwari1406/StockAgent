@@ -1,0 +1,62 @@
+{
+  "response": {
+    "date": "2025-05-29",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.13
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.13
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.09
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.08
+      }
+    ],
+    "strategy_rationale": "The strategy balances high-momentum financials and industrials with fundamentally sound, defensive cash-flow generators. We mitigate valuation risks in consumer staples and leverage risks in industrials by capping exposure to overvalued names while maintaining core positions in high-ROE IT and banking leaders.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "TCS.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "SUNPHARMA.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The CIO synthesized conflicting signals by prioritizing fundamental quality (ROE/Debt) over pure technical momentum. Technical agent favored LT.NS and BHARTIARTL.NS, but fundamental agent flagged debt concerns; consequently, these were allocated moderate weights rather than aggressive ones. Sentiment was neutral, leading to a defensive tilt toward ITC.NS and TCS.NS. ICICIBANK.NS was selected as the primary financial exposure to bridge the gap between technical strength and fundamental stability. SUNPHARMA.NS and HINDUNILVR.NS were underweight due to consensus on overvaluation and lack of positive sentiment catalysts."
+  },
+  "prompt_tokens": 511,
+  "completion_tokens": 578,
+  "cached_at": "2026-11-19 00:06:28"
+}

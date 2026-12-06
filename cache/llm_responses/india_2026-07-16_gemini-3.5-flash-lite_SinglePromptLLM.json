@@ -1,0 +1,62 @@
+{
+  "response": {
+    "date": "2026-07-16",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.01
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes momentum and bullish trend indicators while balancing valuation metrics. ICICIBANK and SUNPHARMA are core holdings due to strong RSI and positive momentum. HDFCBANK and BHARTIARTL provide stability and growth exposure. IT stocks (TCS, INFY) are included for their high ROE despite recent momentum headwinds, serving as value plays. Bearish stocks with poor technicals (HINDUNILVR, ITC, LT) are significantly underweight to mitigate downside risk.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "SUNPHARMA.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "HINDUNILVR.NS",
+      "ITC.NS"
+    ],
+    "audit_log": "The investment committee debated the inclusion of high-valuation stocks like SUNPHARMA and BHARTIARTL. While P/E ratios are elevated, the strong positive momentum (17.4% and 3.6% respectively) and bullish trends outweighed valuation concerns. Conversely, LT was heavily penalized due to its high debt-to-equity ratio (105.29%) and weak RSI (30.59). The committee reached a consensus to prioritize trend-following strategies over pure value-based selection given the current market volatility."
+  },
+  "prompt_tokens": 802,
+  "completion_tokens": 609,
+  "cached_at": "2026-11-18 23:56:36"
+}

@@ -1,0 +1,66 @@
+{
+  "response": {
+    "date": "2025-01-29",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy emphasizes companies with strong ROE and attractive valuations while mitigating bearish technical trends. IT giants TCS and INFY are heavily weighted due to their stellar ROE metrics (45.6% and 29.9% respectively) and positive 60-day momentum, despite mixed trends. Banking majors HDFCBANK and ICICIBANK provide stable allocation given their neutral trends and reasonable P/E ratios. High P/E or bearish stocks like RELIANCE, LT, ITC, SUNPHARMA, and HINDUNILVR are underweighted to manage downside risk in the current market environment.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "HDFCBANK.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "SUNPHARMA.NS",
+      "RELIANCE.NS",
+      "ITC.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The multi-agent committee debated growth versus value, noting that while many heavyweights are experiencing bearish technical trends and lower momentum, fundamental metrics offer strong divergence. The Fundamental Agent pushed heavily for TCS and INFY due to exceptional ROE and reasonable valuations, overriding short-term momentum concerns. The Risk Management Agent flagged high leverage in LT.NS and BHARTIARTL.NS, resulting in a minimal allocation to L&T and cautious sizing elsewhere. Consensus was reached by overweighting the IT and Banking sectors where ROE and stability offset macro headwinds."
+  },
+  "prompt_tokens": 797,
+  "completion_tokens": 673,
+  "cached_at": "2026-11-18 23:49:44"
+}

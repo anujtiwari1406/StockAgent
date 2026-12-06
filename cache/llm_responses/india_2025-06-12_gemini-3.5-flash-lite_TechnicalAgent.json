@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-06-12",
+    "market": "India",
+    "macro_outlook": "The Indian market exhibits mixed momentum with a slight bias toward consolidation. While several large-cap stocks maintain bullish trends, RSI levels are largely neutral, suggesting a lack of strong directional conviction in the short term.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.65,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend supported by robust 60d momentum and positive MACD; RSI is healthy at 58.77."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": -0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with negative MACD and stagnant momentum; currently lacks a clear breakout catalyst."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.55,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend with low volatility and solid 60d momentum; RSI indicates room for further upside."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Strongest momentum profile with high RSI and positive MACD; trend remains firmly bullish."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend despite strong 60d momentum; RSI is slightly weak, suggesting potential consolidation."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with RSI below 50; high volatility relative to momentum suggests caution."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Purely neutral technical setup with RSI near 50 and minimal MACD divergence."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Strong MACD and solid momentum; neutral trend is likely to shift bullish if resistance is cleared."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend confirmed by negative MACD and weak momentum; high volatility increases downside risk."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with decent momentum; requires a breakout above current levels to confirm a bullish shift."
+      }
+    ],
+    "top_picks": [
+      "INFY.NS",
+      "RELIANCE.NS",
+      "HDFCBANK.NS"
+    ],
+    "cautions": [
+      "SUNPHARMA.NS",
+      "HINDUNILVR.NS"
+    ]
+  },
+  "prompt_tokens": 688,
+  "completion_tokens": 808,
+  "cached_at": "2026-11-19 00:06:37"
+}

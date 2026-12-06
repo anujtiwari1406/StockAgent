@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-03-02",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.025
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.025
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes relative strength and stability in a predominantly bearish market. SUNPHARMA is the only bullish performer and receives the highest allocation. ICICIBANK, HINDUNILVR, and LT are selected for their neutral trends and defensive characteristics. IT stocks (INFY, TCS) are included for their strong ROE metrics despite current oversold RSI conditions, suggesting a value-play opportunity. High-debt, bearish-trend stocks are minimized to preserve capital.",
+    "top_overweight": [
+      "SUNPHARMA.NS",
+      "ICICIBANK.NS",
+      "HINDUNILVR.NS"
+    ],
+    "top_underweight": [
+      "BHARTIARTL.NS",
+      "RELIANCE.NS",
+      "HDFCBANK.NS"
+    ],
+    "audit_log": "The investment committee debated the merits of 'catching falling knives' in the IT sector versus rotating into defensive consumer staples. Consensus was reached to maintain a core position in SUNPHARMA due to its unique bullish trend. ICICIBANK was favored over HDFCBANK due to its neutral trend and superior momentum. LT was included despite high debt due to its neutral trend and infrastructure exposure. The committee agreed to underweight high-debt, bearish-trend stocks like BHARTIARTL and RELIANCE to mitigate downside risk."
+  },
+  "prompt_tokens": 807,
+  "completion_tokens": 615,
+  "cached_at": "2026-11-18 23:55:23"
+}

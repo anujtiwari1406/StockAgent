@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-04-20",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.03
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high ROE and low debt-to-equity ratios to navigate current market volatility. TCS and INFY are favored for their strong profitability metrics despite recent momentum headwinds. ITC provides stability with low volatility and high ROE. ICICIBANK is selected for its superior momentum relative to peers. Overweight positions are concentrated in high-quality, efficient balance sheets, while underweight positions are assigned to high-debt or bearish-trend stocks like SUNPHARMA and BHARTIARTL.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "SUNPHARMA.NS",
+      "BHARTIARTL.NS",
+      "HDFCBANK.NS"
+    ],
+    "audit_log": "The strategy committee debated the trade-off between high P/E growth stocks and value-oriented low-debt stocks. The consensus favored quality (ROE) over pure momentum given the neutral trend across most tickers. LT was capped due to high leverage concerns despite positive momentum. SUNPHARMA was heavily penalized due to the bearish trend and high valuation. Final weights were adjusted to ensure sector diversification while maintaining a defensive posture."
+  },
+  "prompt_tokens": 799,
+  "completion_tokens": 592,
+  "cached_at": "2026-11-18 23:55:48"
+}

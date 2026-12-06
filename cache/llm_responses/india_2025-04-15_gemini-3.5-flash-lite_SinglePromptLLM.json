@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-04-15",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.15
+      }
+    ],
+    "strategy_rationale": "The strategy heavily favors large-cap Indian financial and high-momentum leaders (HDFCBANK, ICICIBANK, BHARTIARTL) showing bullish trends and strong recent 60-day momentum. Defensive blue-chips like ITC are utilized for stability, while severely oversold and bearish tech counters (TCS, INFY) receive minimal weight pending trend reversals.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "ICICIBANK.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The multi-agent committee debated growth versus value and technical breakout strength. The Quantitative agent favored banking names due to strong RSI (65.8 and 63.11) and positive 60-day momentum. The Risk agent pushed back on high debt-to-equity in L&T and RELIANCE, capping their allocations. Consensus was reached by overweighting top-tier bullish bank stocks while underweighting bearish IT names exhibiting low RSI and negative momentum."
+  },
+  "prompt_tokens": 802,
+  "completion_tokens": 583,
+  "cached_at": "2026-11-18 23:50:57"
+}

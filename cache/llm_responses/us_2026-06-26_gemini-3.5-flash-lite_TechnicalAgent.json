@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Expert Quantitative Technical Analyst",
+    "date": "2026-06-26",
+    "market": "us",
+    "macro_outlook": "The broader equity market displays a clear divergence between defensive and cyclical leadership holding bullish trends, while major mega-cap technology names are experiencing a corrective consolidation phase characterized by bearish trends, negative MACD readings, and RSI levels approaching oversold territory.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": -0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with RSI at 41.26 and negative MACD indicates lack of clear directional momentum."
+      },
+      {
+        "ticker": "MSFT",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend confirmed by deeply negative MACD and weak momentum alongside moderate volatility."
+      },
+      {
+        "ticker": "NVDA",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with low RSI (37.57) and negative MACD reflects ongoing downward pressure and elevated volatility."
+      },
+      {
+        "ticker": "AMZN",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend and negative MACD outweigh positive 60-day momentum."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Weak RSI at 33.3 and negative MACD under a bearish trend signal strong downward momentum."
+      },
+      {
+        "ticker": "META",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Strong bearish trend with heavy negative momentum (-4.9% 60dMom) and severe MACD divergence (-16.086)."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend, positive MACD, healthy RSI (60.29), and low volatility make this a strong technical outperformer."
+      },
+      {
+        "ticker": "JNJ",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend and positive momentum, though high RSI (72.39) indicates short-term overbought conditions."
+      },
+      {
+        "ticker": "PG",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Steady bullish trend with stable RSI and low realized volatility of 25.9%."
+      },
+      {
+        "ticker": "XOM",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Severe bearish trend with weak RSI (34.17) and heavy negative 60-day momentum (-14.5%)."
+      }
+    ],
+    "top_picks": [
+      "JPM",
+      "JNJ",
+      "PG"
+    ],
+    "cautions": [
+      "META",
+      "XOM",
+      "MSFT"
+    ]
+  },
+  "prompt_tokens": 650,
+  "completion_tokens": 811,
+  "cached_at": "2026-11-18 23:34:17"
+}

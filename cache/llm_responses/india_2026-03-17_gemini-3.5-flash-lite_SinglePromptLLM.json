@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-03-17",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.02
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-ROE, oversold quality stocks while maintaining a defensive stance against the prevailing bearish market trend. SUNPHARMA is the primary overweight due to its unique bullish trend and low volatility. TCS and INFY are allocated significant weights as deep-value plays, given their extremely low RSI levels and strong ROE metrics, suggesting a potential mean reversion. ITC is included for its strong balance sheet and high ROE. LT and BHARTIARTL are minimized due to high debt-to-equity ratios and poor technical momentum.",
+    "top_overweight": [
+      "SUNPHARMA.NS",
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "BHARTIARTL.NS",
+      "RELIANCE.NS"
+    ],
+    "audit_log": "The investment committee debated the merits of 'catching falling knives' in the IT sector. The technical analysis team highlighted the extreme oversold conditions (RSI < 20 for TCS) as a buying opportunity for long-term value. The fundamental team argued for prioritizing ROE and low debt, leading to the overweighting of TCS, INFY, and ITC. Concerns regarding LT's high leverage (105% D/E) and volatile price action led to a significant underweight position. SUNPHARMA was unanimously selected as the anchor due to its positive momentum in a bearish market."
+  },
+  "prompt_tokens": 809,
+  "completion_tokens": 635,
+  "cached_at": "2026-11-18 23:55:30"
+}

@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-06-26",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio balances high-momentum financial and industrial leaders with fundamentally sound, low-leverage technology and defensive stocks to mitigate volatility during a period of market consolidation.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "RELIANCE.NS",
+      "TCS.NS"
+    ],
+    "top_underweight": [
+      "BHARTIARTL.NS",
+      "SUNPHARMA.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The CIO synthesized conflicting signals by prioritizing HDFCBANK and RELIANCE for their technical momentum, despite fundamental concerns elsewhere. Fundamental strength in TCS and INFY provided a hedge against technical overbought signals in other sectors. ITC was selected as a core holding due to consensus sentiment support. LT and BHARTIARTL were trimmed due to fundamental debt concerns and technical overbought warnings, respectively. The final allocation reflects a defensive tilt to account for the neutral sentiment environment while maintaining exposure to high-ROE leaders."
+  },
+  "prompt_tokens": 566,
+  "completion_tokens": 547,
+  "cached_at": "2026-11-19 00:08:02"
+}

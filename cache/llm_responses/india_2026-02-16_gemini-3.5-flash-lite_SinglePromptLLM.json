@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2026-02-16",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.04
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.03
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes momentum and technical strength, favoring ICICIBANK.NS and LT.NS which show bullish trends. We are selectively bottom-fishing in high-ROE, oversold IT stocks (INFY.NS, TCS.NS) that are currently undervalued relative to their historical performance, anticipating a mean reversion. Defensive exposure is maintained through SUNPHARMA.NS, while high-valuation or weak-momentum stocks are minimized.",
+    "top_overweight": [
+      "ICICIBANK.NS",
+      "LT.NS"
+    ],
+    "top_underweight": [
+      "ITC.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The technical analysis team identified ICICIBANK and LT as the only stocks with positive momentum and bullish trends, leading to a combined 45% allocation. The valuation team argued for aggressive accumulation of INFY and TCS due to their high ROE and oversold RSI levels (below 30), suggesting a strong value play despite the bearish trend. The risk management team cautioned against high debt-to-equity ratios in LT and BHARTIARTL, leading to a cap on LT and a reduction in BHARTIARTL. Consensus was reached to prioritize growth-at-a-reasonable-price (GARP) by balancing the bullish momentum of financials with the deep-value potential of the IT sector."
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 620,
+  "cached_at": "2026-11-18 23:55:14"
+}

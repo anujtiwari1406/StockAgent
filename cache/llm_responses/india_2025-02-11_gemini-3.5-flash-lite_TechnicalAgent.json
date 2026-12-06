@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-02-11",
+    "market": "india",
+    "macro_outlook": "The Indian market exhibits a mixed technical landscape with a clear divergence between defensive momentum leaders and broad-market weakness. While select names like BHARTIARTL show strong bullish trend persistence, a significant portion of the Nifty heavyweights are currently in bearish territory or testing critical support levels, suggesting a cautious stance with a focus on mean-reversion opportunities in oversold stocks.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with RSI at 43.42 indicates lack of directional conviction; MACD is marginally positive but momentum is stagnant."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend confirmed by negative MACD and RSI below 40; lack of positive momentum suggests further downside risk."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "RSI near 50 and positive MACD suggest consolidation; waiting for a breakout above recent resistance."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.3,
+        "signal": "BUY",
+        "key_rationale": "Positive 60d momentum despite neutral trend; RSI is healthy, suggesting potential for trend reversal to the upside."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Stable technical profile with neutral trend and low volatility; waiting for momentum to align with price."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Strong bearish trend with significant negative momentum and RSI approaching oversold territory."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": -0.5,
+        "signal": "SELL",
+        "key_rationale": "Weakest momentum in the group with RSI at 33.47; high risk of continued downtrend."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Severe bearish trend with high realized volatility and deep negative MACD; significant technical damage."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Consistent bearish trend and negative momentum; RSI indicates lack of buying interest."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Strongest performer with bullish trend, high momentum, and RSI showing healthy accumulation."
+      }
+    ],
+    "top_picks": [
+      "BHARTIARTL.NS",
+      "INFY.NS"
+    ],
+    "cautions": [
+      "LT.NS",
+      "ITC.NS",
+      "HINDUNILVR.NS"
+    ]
+  },
+  "prompt_tokens": 682,
+  "completion_tokens": 841,
+  "cached_at": "2026-11-19 00:01:29"
+}

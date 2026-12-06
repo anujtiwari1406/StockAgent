@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-01-02",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.01
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-ROE, low-debt IT sector leaders (TCS, INFY) due to their strong fundamentals and bullish momentum. Reliance and L&T are included for their strong growth momentum and market leadership, despite higher leverage. Defensive positioning is maintained via HDFC Bank and Bharti Airtel. Underweight positions are assigned to stocks with bearish trends (ITC, ICICIBANK) or high valuation/low momentum profiles (HINDUNILVR).",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "RELIANCE.NS"
+    ],
+    "top_underweight": [
+      "ITC.NS",
+      "HINDUNILVR.NS",
+      "ICICIBANK.NS"
+    ],
+    "audit_log": "The selection process began by filtering for bullish trends and high ROE. TCS and INFY were identified as the core holdings due to their superior ROE and manageable debt levels. A debate occurred regarding Reliance's high debt; however, its strong momentum and market dominance justified a significant allocation. ITC was heavily penalized due to its extremely low RSI (15.42) and high volatility, signaling a potential value trap. ICICIBANK was reduced due to its bearish trend. The final weights were adjusted to ensure a balanced risk profile across sectors while maintaining a 1.0 total allocation."
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 622,
+  "cached_at": "2026-11-18 23:54:47"
+}

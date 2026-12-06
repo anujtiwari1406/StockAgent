@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2026-01-02",
+    "market": "india",
+    "macro_outlook": "The Indian market shows mixed momentum with strong bullish trends in large-cap industrials and IT, while consumer staples and select financials face downward pressure or consolidation. High volatility in oversold stocks suggests caution against immediate mean-reversion plays.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.75,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend with robust 60d momentum and healthy RSI; momentum remains positive despite nearing overbought territory."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Solid bullish trend with positive MACD and moderate RSI, indicating sustainable growth potential."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with flat MACD; lacks clear directional momentum to justify a new position."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.65,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend supported by strong MACD and healthy momentum, though higher volatility requires tighter stop-losses."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": -0.5,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend confirmed by negative MACD and weak momentum; price action suggests further downside risk."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with significant negative MACD divergence and high volatility; wait for stabilization."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": -0.8,
+        "signal": "SELL",
+        "key_rationale": "Extreme oversold RSI (15.42) combined with bearish trend and high volatility indicates a breakdown; avoid catching a falling knife."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.85,
+        "signal": "BUY",
+        "key_rationale": "Strongest momentum in the group with bullish trend and high MACD; price is trending well despite nearing overbought RSI."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with negative MACD; currently lacks the momentum to break out of its consolidation range."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend with positive MACD; momentum is steady and price is well-supported."
+      }
+    ],
+    "top_picks": [
+      "LT.NS",
+      "RELIANCE.NS",
+      "INFY.NS"
+    ],
+    "cautions": [
+      "ITC.NS shows extreme oversold conditions with high volatility, indicating a potential structural breakdown.",
+      "HINDUNILVR.NS exhibits high realized volatility which may lead to erratic price swings."
+    ]
+  },
+  "prompt_tokens": 685,
+  "completion_tokens": 845,
+  "cached_at": "2026-11-19 00:15:38"
+}

@@ -1,0 +1,25 @@
+Market,Strategy,Metric,Point Estimate,95% CI Lower,95% CI Upper
+INDIA,EqualWeight_1N,Sharpe Ratio,-0.842,-2.102,0.54
+INDIA,EqualWeight_1N,Cumulative Return (%),-11.66,-35.84,20.31
+INDIA,Index_BuyHold,Sharpe Ratio,-0.426,-1.796,1.123
+INDIA,Index_BuyHold,Cumulative Return (%),-2.91,-31.14,36.01
+INDIA,Rolling_Markowitz_MVO,Sharpe Ratio,-0.797,-2.105,0.83
+INDIA,Rolling_Markowitz_MVO,Cumulative Return (%),-12.14,-40.01,29.0
+INDIA,SinglePrompt_LLM,Sharpe Ratio,-1.379,-2.407,-0.03
+INDIA,SinglePrompt_LLM,Cumulative Return (%),-25.97,-46.06,6.52
+INDIA,MultiAgent_NoGuardrail,Sharpe Ratio,-1.103,-2.156,0.478
+INDIA,MultiAgent_NoGuardrail,Cumulative Return (%),-18.23,-39.58,19.0
+INDIA,MultiAgent_With_CVaR_Guardrail,Sharpe Ratio,-1.097,-2.268,0.294
+INDIA,MultiAgent_With_CVaR_Guardrail,Cumulative Return (%),-18.09,-40.81,14.79
+US,EqualWeight_1N,Sharpe Ratio,1.134,-0.334,3.169
+US,EqualWeight_1N,Cumulative Return (%),44.92,-2.66,119.42
+US,Index_BuyHold,Sharpe Ratio,0.679,-0.614,2.484
+US,Index_BuyHold,Cumulative Return (%),29.16,-12.5,88.41
+US,Rolling_Markowitz_MVO,Sharpe Ratio,1.172,-0.387,3.32
+US,Rolling_Markowitz_MVO,Cumulative Return (%),40.09,-2.94,100.92
+US,SinglePrompt_LLM,Sharpe Ratio,0.651,-0.764,2.704
+US,SinglePrompt_LLM,Cumulative Return (%),30.41,-16.62,112.39
+US,MultiAgent_NoGuardrail,Sharpe Ratio,0.733,-0.737,2.738
+US,MultiAgent_NoGuardrail,Cumulative Return (%),34.01,-17.83,112.8
+US,MultiAgent_With_CVaR_Guardrail,Sharpe Ratio,1.134,-0.316,3.129
+US,MultiAgent_With_CVaR_Guardrail,Cumulative Return (%),43.44,-2.42,112.41

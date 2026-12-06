@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-09-22",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The portfolio balances stable, low-volatility banking leaders like HDFCBANK with strong cash generators like TCS and ITC, while capturing positive momentum in BHARTIARTL and LT. Underperforming or bearish names with high volatility such as INFY are kept to a minimum.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "TCS.NS",
+      "BHARTIARTL.NS",
+      "LT.NS"
+    ],
+    "top_underweight": [
+      "INFY.NS",
+      "ICICIBANK.NS"
+    ],
+    "audit_log": "The quantitative risk agent highlighted low volatility and solid ROE for TCS and HDFCBANK, justifying their higher weights. The fundamental agent flagged INFY and ICICIBANK for bearish trends and negative short-term momentum, prompting lower allocations. LT and BHARTIARTL were selected for their bullish trends despite high leverage."
+  },
+  "prompt_tokens": 800,
+  "completion_tokens": 525,
+  "cached_at": "2026-11-18 23:53:45"
+}

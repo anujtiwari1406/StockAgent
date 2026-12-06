@@ -1,0 +1,64 @@
+{
+  "response": {
+    "date": "2026-06-03",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.08
+      }
+    ],
+    "strategy_rationale": "The strategy balances fundamental growth in IT and Banking with defensive stability from ITC, while hedging against technical bearishness by underweighting high-debt industrials and overvalued consumer staples.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "HDFCBANK.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "BHARTIARTL.NS",
+      "HINDUNILVR.NS"
+    ],
+    "audit_log": "The CIO resolved the conflict between the Technical Agent's bearish outlook and the Fundamental Agent's growth-oriented view by adopting a core-satellite approach. We prioritized fundamental strength in IT (TCS, INFY) and Banking (HDFCBANK) to capture long-term value, despite technical warnings. To address the Technical Agent's concerns regarding momentum, we reduced exposure to LT.NS and BHARTIARTL.NS due to fundamental debt concerns. ITC.NS was elevated to provide a defensive anchor in line with the Sentiment Agent's observation of market consolidation. The final allocation reflects a neutral-to-defensive stance, ensuring liquidity while maintaining exposure to high-conviction fundamental picks."
+  },
+  "prompt_tokens": 526,
+  "completion_tokens": 595,
+  "cached_at": "2026-11-19 00:21:45"
+}

@@ -1,0 +1,65 @@
+{
+  "response": {
+    "date": "2025-09-08",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "Given the predominantly bearish technical backdrop across the broad market, the strategy favors defensive, high-momentum, and high-ROE stocks like HINDUNILVR.NS while selectively accumulating stable financials with low volatility (HDFCBANK.NS and ICICIBANK.NS). Highly volatile or heavily negative momentum names are kept to minimal weights.",
+    "top_overweight": [
+      "HINDUNILVR.NS",
+      "HDFCBANK.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "LT.NS",
+      "SUNPHARMA.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The multi-agent consensus noted widespread bearish trends and weak 60-day momentum, notably in IT (TCS, INFY). HINDUNILVR stood out as the sole major bull trend with strong positive momentum (14.3%), justifying the largest overweight position. Financials (HDFCBANK, ICICIBANK) showed the lowest volatility (13.0% and 10.2% respectively) and defensive robustness, receiving moderate overweights. High leverage in LT and BHARTIARTL capped their allocations despite strategic sector relevance."
+  },
+  "prompt_tokens": 805,
+  "completion_tokens": 615,
+  "cached_at": "2026-11-18 23:53:40"
+}

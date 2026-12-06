@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2026-07-02",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.18
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.16
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.09
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.07
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes financial sector strength identified by technical and fundamental agents, while balancing IT sector exposure by favoring fundamental growth over short-term technical volatility. Defensive positioning is maintained through ITC and moderate exposure to consumer staples to mitigate macro uncertainty.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The CIO reconciled the conflict between technical warnings on IT and fundamental support for TCS/INFY by adopting a moderate, long-term fundamental stance on IT while respecting technical momentum in financials. HDFCBANK was selected as the core anchor due to consensus support across technical and fundamental agents. SUNPHARMA was kept at a moderate weight, balancing technical momentum against fundamental valuation concerns. The sentiment agent's neutral outlook led to a defensive tilt, increasing weight in ITC to provide stability during the current consolidation phase. LT and HINDUNILVR were assigned lower weights due to fundamental cautions regarding valuation and growth headwinds."
+  },
+  "prompt_tokens": 539,
+  "completion_tokens": 563,
+  "cached_at": "2026-11-19 00:22:54"
+}

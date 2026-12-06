@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-02-11",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.2
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy favors stocks with positive momentum and strong ROE profiles while reducing exposure to deeply bearish technical trends. INFY.NS leads due to attractive valuation and positive 60-day momentum. BHARTIARTL.NS is heavily weighted due to strong bullish momentum and high RSI despite high valuation. Banking heavyweights ICICIBANK.NS and HDFCBANK.NS are maintained for stability.",
+    "top_overweight": [
+      "INFY.NS",
+      "BHARTIARTL.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "TCS.NS"
+    ],
+    "audit_log": "The quantitative agent recommended strong weight in INFY and BHARTIARTL due to positive 60d momentum and bullish technical trends. The risk management agent flagged high D/E in LT.NS and bearish momentum across multiple consumer staples, leading to steep underweight allocations for LT.NS, HINDUNILVR.NS, and ITC.NS. Consensus reached on allocating core weight to liquid banking and IT names with solid return profiles."
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 578,
+  "cached_at": "2026-11-18 23:49:53"
+}

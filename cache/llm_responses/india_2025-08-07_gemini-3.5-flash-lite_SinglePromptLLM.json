@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-08-07",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.13
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy balances defensive capital allocation in fundamentally sound, high-ROE, low-volatility names with opportunistic accumulation of oversold large-caps. High weight is assigned to banking leaders like HDFCBANK and ICICIBANK for stability, along with IT stalwarts TCS and INFY experiencing oversold conditions (low RSI). HINDUNILVR and BHARTIARTL are included to capture positive momentum and bullish trends, while high-debt or high-valuation constituents like LT and SUNPHARMA are kept at lower weights.",
+    "top_overweight": [
+      "HDFCBANK.NS",
+      "INFY.NS",
+      "TCS.NS"
+    ],
+    "top_underweight": [
+      "LT.NS",
+      "SUNPHARMA.NS",
+      "RELIANCE.NS"
+    ],
+    "audit_log": "Agent debate focused on balancing weak technicals across several index heavyweights against strong underlying ROE metrics. Quantitative consensus favored a defensive-growth blend. Banking sector was favored due to low volatility and moderate valuations. IT stocks (TCS, INFY) presented deep oversold RSI readings (<35), prompting a contrarian overweight stance. High leverage in LT and high P/E multiples in SUNPHARMA and RELIANCE resulted in conservative sizing."
+  },
+  "prompt_tokens": 800,
+  "completion_tokens": 607,
+  "cached_at": "2026-11-18 23:53:13"
+}

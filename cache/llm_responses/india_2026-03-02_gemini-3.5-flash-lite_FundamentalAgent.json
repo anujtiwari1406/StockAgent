@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Senior Equity Research Fundamental Analyst",
+    "date": "2026-03-02",
+    "market": "India",
+    "macro_outlook": "The Indian equity market shows a divergence between high-growth technology and defensive consumer staples, with significant valuation premiums in sectors like healthcare and telecom. Balance sheet health remains a critical differentiator as interest rate sensitivity impacts capital-intensive sectors like industrials and telecom.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Moderate valuation with reasonable leverage, but ROE is suppressed compared to peers, reflecting capital-intensive energy and retail expansion."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Exceptional ROE of 45.6% and very low debt levels make this a high-quality compounder with attractive forward valuation."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Strong market position with a compelling forward P/E of 13.16; valuation is attractive relative to historical averages."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Strong profitability metrics and the lowest forward P/E in the tech cohort, indicating an undervalued growth opportunity."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.4,
+        "signal": "HOLD",
+        "key_rationale": "Solid ROE improvement, but currently trading at a premium compared to HDFC Bank, limiting immediate upside."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Extremely high valuation multiples (Forward P/E 37.36) are difficult to justify given moderate growth prospects."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Strong balance sheet with negligible debt and high ROE; provides defensive stability at a reasonable valuation."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": -0.2,
+        "signal": "SELL",
+        "key_rationale": "High debt-to-equity ratio (105%) and elevated valuation pose risks in a volatile interest rate environment."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "High forward P/E of 29.8 relative to a modest ROE of 13.1% suggests the stock is currently overvalued."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Strong ROE growth, but high leverage (100% D/E) and high valuation multiples warrant caution."
+      }
+    ],
+    "top_picks": [
+      "TCS.NS",
+      "INFY.NS",
+      "HDFCBANK.NS"
+    ],
+    "cautions": [
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "SUNPHARMA.NS"
+    ]
+  },
+  "prompt_tokens": 599,
+  "completion_tokens": 878,
+  "cached_at": "2026-11-19 00:18:10"
+}

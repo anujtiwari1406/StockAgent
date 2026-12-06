@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2026-09-10",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.02
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-ROE, low-leverage companies with attractive valuations (TCS, INFY) to navigate the current bearish/neutral market sentiment. We favor IT sector resilience over high-valuation consumer staples and high-debt infrastructure plays. ICICIBANK is included for its relative momentum strength compared to peers in the banking sector.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The investment committee debated the market-wide bearish RSI signals. The consensus was to avoid 'value traps' with high P/E ratios (HINDUNILVR, BHARTIARTL) and focus on quality balance sheets. TCS and INFY were selected as core holdings due to superior ROE and manageable debt levels. ICICIBANK was chosen over HDFCBANK due to better momentum performance despite the broader banking sector weakness. LT was kept at a moderate weight due to high debt concerns despite neutral technicals."
+  },
+  "prompt_tokens": 797,
+  "completion_tokens": 568,
+  "cached_at": "2026-11-18 23:57:13"
+}

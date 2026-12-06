@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2025-12-04",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.07
+      }
+    ],
+    "strategy_rationale": "The portfolio balances high-conviction fundamental growth in IT and defensives with technical momentum in large-cap leaders. We mitigate overbought risks in IT by capping exposure and leverage the defensive stability of ITC and HDFCBANK to hedge against sentiment-driven consolidation.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "TCS.NS"
+    ],
+    "top_underweight": [
+      "BHARTIARTL.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The CIO synthesized conflicting data by prioritizing fundamental quality in IT (TCS/INFY) despite technical overbought signals, opting for moderate weightings to capture growth while respecting RSI warnings. The technical preference for SUNPHARMA was balanced against fundamental concerns regarding healthcare valuations. ITC was given a neutral-to-positive weight to align with sentiment-driven stability, offsetting the technical downtrend. LT and BHARTIARTL were underweight due to fundamental debt concerns and technical volatility risks. The final allocation ensures diversification across sectors while maintaining a defensive core to navigate the current neutral sentiment environment."
+  },
+  "prompt_tokens": 576,
+  "completion_tokens": 555,
+  "cached_at": "2026-11-19 00:14:39"
+}

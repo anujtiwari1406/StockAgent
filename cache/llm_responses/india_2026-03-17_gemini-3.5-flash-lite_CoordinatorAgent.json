@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-03-17",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.06
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.04
+      }
+    ],
+    "strategy_rationale": "The strategy prioritizes high-ROE, low-debt defensive growth (TCS, INFY, ITC) to mitigate the current bearish technical momentum. We balance this with exposure to systemic banking leaders (ICICI, HDFC) to capture potential mean reversion, while underweighting sectors with stretched valuations or negative technical trends like LT and HINDUNILVR.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "ITC.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "RELIANCE.NS"
+    ],
+    "audit_log": "The Technical agent highlighted a bearish trend, while the Fundamental agent emphasized quality and balance sheet strength. I resolved the conflict by favoring fundamental quality (TCS, INFY) as a hedge against technical downside. Sentiment was neutral, suggesting a defensive posture. I reduced exposure to LT and HINDUNILVR due to the Fundamental agent's caution regarding valuations and the Technical agent's bearish outlook. Banking stocks were maintained at moderate weights to balance the portfolio against the oversold conditions identified by the Technical agent."
+  },
+  "prompt_tokens": 528,
+  "completion_tokens": 582,
+  "cached_at": "2026-11-19 00:18:50"
+}

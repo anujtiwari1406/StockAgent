@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-08-25",
+    "market": "us",
+    "allocations": [
+      {
+        "ticker": "AAPL",
+        "weight": 0.1
+      },
+      {
+        "ticker": "MSFT",
+        "weight": 0.15
+      },
+      {
+        "ticker": "NVDA",
+        "weight": 0.2
+      },
+      {
+        "ticker": "AMZN",
+        "weight": 0.08
+      },
+      {
+        "ticker": "GOOGL",
+        "weight": 0.1
+      },
+      {
+        "ticker": "META",
+        "weight": 0.07
+      },
+      {
+        "ticker": "JPM",
+        "weight": 0.12
+      },
+      {
+        "ticker": "JNJ",
+        "weight": 0.03
+      },
+      {
+        "ticker": "PG",
+        "weight": 0.05
+      },
+      {
+        "ticker": "XOM",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The strategy balances high-conviction growth opportunities in AI and mega-cap tech with stable defensive allocations, mitigating overbought technical conditions and elevated valuations through disciplined risk management.",
+    "top_overweight": [
+      "NVDA",
+      "MSFT",
+      "JPM"
+    ],
+    "top_underweight": [
+      "JNJ",
+      "PG",
+      "META"
+    ],
+    "audit_log": "The Neuro-Symbolic Coordinator resolved conflicting recommendations across agents. For NVDA, both technical and fundamental agents strongly favored the stock, justifying an overweight allocation of 0.20. For GOOGL, fundamental strength conflicted with technical overbought RSI alerts, leading to a moderate balanced weight of 0.10. Similarly, JNJ faced fundamental and technical cautions, resulting in a defensive underweight of 0.03. MSFT and JPM received strong backing from sentiment, technical, and fundamental reports, securing 0.15 and 0.12 respectively. All remaining assets were allocated appropriately based on macroeconomic stability, ensuring total weights sum strictly to 1.0."
+  },
+  "prompt_tokens": 437,
+  "completion_tokens": 531,
+  "cached_at": "2026-11-18 21:57:23"
+}

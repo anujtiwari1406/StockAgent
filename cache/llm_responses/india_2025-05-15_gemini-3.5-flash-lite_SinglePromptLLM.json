@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-05-15",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The allocation strategy focuses on overweighting high-momentum bullish stocks with solid growth prospects while maintaining exposure to quality defensives. Strong weight is assigned to top-performing financial and conglomerate names like RELIANCE.NS, ICICIBANK.NS, and HDFCBANK.NS due to robust bullish trends and positive 60-day momentum. Neutral or lagging names with negative momentum such as INFY.NS and TCS.NS are underweighted, while defensive compounders like ITC.NS and BHARTIARTL.NS anchor the portfolio stability.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "ICICIBANK.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "INFY.NS",
+      "HINDUNILVR.NS",
+      "TCS.NS"
+    ],
+    "audit_log": "The multi-agent investment committee evaluated technical indicators, valuation metrics, and leverage risks. The fundamental analyst flagged elevated P/E ratios in HINDUNILVR.NS and SUNPHARMA.NS, advising lower weights. The quantitative technical agent strongly advocated for increasing weight in RELIANCE.NS, ICICIBANK.NS, and LT.NS due to bullish trends and robust positive 60-day momentum. The risk management agent mitigated debt-to-equity concerns in LT.NS and BHARTIARTL.NS by balancing them against their strong market positions and defensive characteristics. Consensus was reached on an optimized weighting summing to exactly 1.0."
+  },
+  "prompt_tokens": 805,
+  "completion_tokens": 661,
+  "cached_at": "2026-11-18 23:51:24"
+}

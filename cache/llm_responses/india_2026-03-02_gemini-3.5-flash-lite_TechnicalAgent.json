@@ -1,0 +1,80 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2026-03-02",
+    "market": "india",
+    "macro_outlook": "The Indian market is exhibiting significant technical weakness with a majority of large-cap stocks in bearish trends. Oversold conditions (RSI < 30) are prevalent in IT and Banking sectors, suggesting potential for short-term mean reversion, though momentum remains negative across the board.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": -0.4,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend with RSI approaching oversold territory; wait for stabilization before considering entry."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": -0.6,
+        "signal": "HOLD",
+        "key_rationale": "Deeply bearish momentum and high volatility; RSI is oversold but trend strength remains weak."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": -0.5,
+        "signal": "HOLD",
+        "key_rationale": "Oversold RSI suggests potential for a bounce, but MACD and trend remain firmly bearish."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Strongest bearish momentum in the group with RSI at 23.21; high volatility indicates further downside risk."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend and MACD near zero; currently consolidating with lower volatility than peers."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with moderate RSI; lacks clear directional momentum to justify a position."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": -0.4,
+        "signal": "HOLD",
+        "key_rationale": "Significant negative 60d momentum; trend remains bearish despite moderate RSI levels."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with positive MACD; showing relative resilience compared to the broader market."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "The only stock with a bullish trend and positive MACD; momentum is superior to the rest of the index."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": -0.5,
+        "signal": "HOLD",
+        "key_rationale": "Oversold RSI (29.3) indicates potential mean reversion, but bearish trend and negative MACD persist."
+      }
+    ],
+    "top_picks": [
+      "SUNPHARMA.NS"
+    ],
+    "cautions": [
+      "INFY.NS",
+      "TCS.NS"
+    ]
+  },
+  "prompt_tokens": 692,
+  "completion_tokens": 796,
+  "cached_at": "2026-11-19 00:18:03"
+}

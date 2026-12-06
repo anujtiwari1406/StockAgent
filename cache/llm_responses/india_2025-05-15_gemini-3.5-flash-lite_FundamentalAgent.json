@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Senior Equity Research Fundamental Analyst",
+    "date": "2025-05-15",
+    "market": "india",
+    "macro_outlook": "The Indian equity market shows a mix of high-growth technology resilience and stretched valuations in consumer defensive and infrastructure sectors. Balance sheet discipline remains a key differentiator for long-term compounding.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Moderate valuation with reasonable leverage, but ROE is suppressed by heavy capital expenditure cycles."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Exceptional ROE of 45.6% and very low debt profile make it a high-quality compounder at reasonable forward multiples."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Attractive forward P/E of 13.16 relative to historical averages; strong market position despite recent margin pressures."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Strong profitability metrics and clean balance sheet; valuation is attractive compared to peers in the IT sector."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.5,
+        "signal": "HOLD",
+        "key_rationale": "Solid ROE improvement, but current valuation is becoming fully priced relative to historical norms."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Excessive valuation multiples (Forward P/E 37.36) relative to current growth trajectory."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Excellent ROE, negligible debt, and reasonable valuation provide a strong defensive play with dividend appeal."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Strong order book, but high debt-to-equity ratio (105%) increases sensitivity to interest rate volatility."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "High valuation multiples are not fully supported by current ROE levels; requires margin expansion to justify price."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.3,
+        "signal": "HOLD",
+        "key_rationale": "Strong forward earnings growth potential, but high leverage remains a structural concern."
+      }
+    ],
+    "top_picks": [
+      "TCS.NS",
+      "INFY.NS",
+      "ITC.NS"
+    ],
+    "cautions": [
+      "High debt-to-equity ratios in infrastructure and telecom sectors",
+      "Stretched valuation multiples in consumer defensive stocks",
+      "Interest rate sensitivity for high-leverage firms"
+    ]
+  },
+  "prompt_tokens": 599,
+  "completion_tokens": 836,
+  "cached_at": "2026-11-19 00:05:30"
+}

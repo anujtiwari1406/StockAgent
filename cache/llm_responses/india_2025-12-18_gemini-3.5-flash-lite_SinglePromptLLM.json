@@ -1,0 +1,61 @@
+{
+  "response": {
+    "date": "2025-12-18",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.025
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.025
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-ROE, bullish-trend IT sector leaders (TCS, INFY) to capture momentum. Reliance is held as a core anchor due to its neutral trend and market weight. Financials (HDFC, ICICI) are included for stability despite neutral trends, while high-valuation or bearish stocks (HINDUNILVR, BHARTIARTL) are significantly underweight to mitigate downside risk.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The quantitative analysis team identified IT stocks as the primary growth drivers based on high ROE and bullish trends. The risk management team flagged HINDUNILVR for its bearish trend and high P/E, leading to a reduction in exposure. LT and BHARTIARTL were scrutinized for high debt-to-equity ratios, resulting in a conservative allocation for LT and a minimal position for BHARTIARTL. Consensus was reached to overweight TCS and INFY while maintaining defensive positions in banking to balance the portfolio volatility."
+  },
+  "prompt_tokens": 799,
+  "completion_tokens": 580,
+  "cached_at": "2026-11-18 23:54:36"
+}

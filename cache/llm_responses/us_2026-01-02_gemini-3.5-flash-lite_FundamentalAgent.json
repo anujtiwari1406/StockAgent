@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Senior Equity Research Fundamental Analyst",
+    "date": "2026-01-02",
+    "market": "us",
+    "macro_outlook": "The current market environment requires selective focus on companies with strong return on equity and manageable debt-to-equity ratios. Valuations are somewhat elevated across select technology and consumer names, creating opportunities in reasonably priced mega-caps and financials.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Exceptional ROE at 142.3%, but weighed down by an expensive trailing P/E of 39.46 and higher relative leverage (D/E 84.29%)."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Solid ROE of 34.2%, healthy balance sheet with a low D/E of 28.46%, and reasonable forward P/E compression down to 20.88."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.9,
+        "signal": "BUY",
+        "key_rationale": "Massive earnings growth potential drives forward P/E down to an attractive 9.59, backed by stellar 117.2% ROE and pristine solvency."
+      },
+      {
+        "ticker": "AMZN",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Balanced profile with sustainable ROE of 27.4%, moderate D/E of 49.68%, and fair valuation multiples."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Highly attractive valuation with a trailing P/E of just 14.79, combined with a strong 44.3% ROE and low debt."
+      },
+      {
+        "ticker": "META",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Solid operational profitability with a 32.3% ROE and reasonable forward P/E of 17.31."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Attractive financial sector profile with an inexpensive trailing P/E of 13.78 and steady 18.0% ROE."
+      },
+      {
+        "ticker": "JNJ",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Excessive trailing P/E of 42.24 paired with a modest 20.0% ROE suggests overvaluation for the healthcare major."
+      },
+      {
+        "ticker": "PG",
+        "score": -0.1,
+        "signal": "HOLD",
+        "key_rationale": "Stable consumer defensive player with a 29.6% ROE, but limited upside given a 25.79 trailing P/E and higher leverage."
+      },
+      {
+        "ticker": "XOM",
+        "score": 0.3,
+        "signal": "HOLD",
+        "key_rationale": "Very strong balance sheet with a D/E of 12.57%, though lower ROE of 15.5% limits fundamental outperformance."
+      }
+    ],
+    "top_picks": [
+      "NVDA",
+      "GOOGL",
+      "MSFT"
+    ],
+    "cautions": [
+      "JNJ",
+      "AAPL"
+    ]
+  },
+  "prompt_tokens": 578,
+  "completion_tokens": 919,
+  "cached_at": "2026-11-18 23:19:22"
+}

@@ -1,0 +1,80 @@
+{
+  "response": {
+    "role": "Financial Sentiment and News Intelligence Analyst",
+    "date": "2026-04-20",
+    "market": "india",
+    "macro_outlook": "The Indian market is currently exhibiting a period of consolidation with low volatility, characterized by neutral sentiment across major blue-chip stocks as investors await fresh macroeconomic triggers.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral sentiment; lack of specific news catalysts leads to a wait-and-see approach."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Market updates indicate no significant deviation from expected performance trends."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Stable market updates with no new material information affecting valuation."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral sentiment; price action remains range-bound."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Standard market updates; no catalysts identified."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral market sentiment; consistent with broader index performance."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Positive operational performance and institutional backing support a bullish outlook."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Market updates reflect standard trading activity without new directional news."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral sentiment; no specific developments reported."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Market updates indicate no significant change in sentiment or outlook."
+      }
+    ],
+    "top_picks": [
+      "ITC.NS"
+    ],
+    "cautions": [
+      "The market is currently dominated by neutral sentiment, suggesting a lack of conviction in the broader indices.",
+      "Reliance on generic market updates for most large-cap stocks indicates a potential lack of liquidity or interest in the current session."
+    ]
+  },
+  "prompt_tokens": 420,
+  "completion_tokens": 726,
+  "cached_at": "2026-11-19 00:19:41"
+}

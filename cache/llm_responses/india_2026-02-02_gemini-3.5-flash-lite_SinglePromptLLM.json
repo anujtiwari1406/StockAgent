@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2026-02-02",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.02
+      }
+    ],
+    "strategy_rationale": "The portfolio prioritizes high-ROE, low-debt IT sector leaders (TCS, INFY) which show positive momentum and stable valuations. Defensive exposure is maintained through HINDUNILVR, while cyclical exposure is balanced via ICICIBANK and LT. Stocks with bearish trends and weak momentum (ITC, BHARTIARTL, RELIANCE) are significantly underweight to preserve capital during current market volatility.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "HINDUNILVR.NS"
+    ],
+    "top_underweight": [
+      "ITC.NS",
+      "BHARTIARTL.NS",
+      "HDFCBANK.NS"
+    ],
+    "audit_log": "The investment committee debated the merits of bottom-fishing oversold stocks like ITC (RSI 20.41) versus following momentum. The consensus was to favor quality and ROE over pure technical oversold signals. TCS and INFY were selected as core holdings due to superior ROE and bullish/neutral trends. High-debt entities like LT and BHARTIARTL were capped to mitigate interest rate risk. The final allocation reflects a defensive tilt given the prevalence of bearish trends across the broader index."
+  },
+  "prompt_tokens": 799,
+  "completion_tokens": 595,
+  "cached_at": "2026-11-18 23:55:08"
+}

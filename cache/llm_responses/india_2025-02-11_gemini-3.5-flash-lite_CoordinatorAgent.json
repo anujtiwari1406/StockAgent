@@ -1,0 +1,62 @@
+{
+  "response": {
+    "date": "2025-02-11",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The strategy prioritizes high-quality, fundamentally sound IT and Banking stocks to capture growth and stability, while maintaining a defensive posture in consumer staples and industrials due to valuation and debt concerns. We balance technical momentum in telecommunications with fundamental value in financials.",
+    "top_overweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "HDFCBANK.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The CIO synthesized conflicting reports by weighting fundamental strength in IT (TCS, INFY) and Banking (HDFCBANK) as the core of the portfolio. Technical momentum in BHARTIARTL was acknowledged but tempered by fundamental debt concerns. HINDUNILVR and LT were significantly underweight due to consensus on stretched valuations and high debt levels respectively. ITC was given a moderate weight to align with sentiment-driven stability during the current consolidation phase. The final allocation reflects a risk-adjusted approach to navigate the current lack of market volatility."
+  },
+  "prompt_tokens": 552,
+  "completion_tokens": 557,
+  "cached_at": "2026-11-19 00:01:52"
+}

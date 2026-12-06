@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-05-15",
+    "market": "india",
+    "macro_outlook": "The Indian market exhibits strong bullish momentum across key large-cap indices, supported by positive MACD crossovers and sustained trend strength. However, elevated RSI levels in several leaders suggest a potential for short-term mean reversion or consolidation.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.65,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend and momentum; RSI approaching overbought territory but MACD remains robust."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with negative 60d momentum; lack of clear directional conviction."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Healthy bullish trend with moderate RSI and positive momentum; low volatility profile."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with high realized volatility and weak 60d momentum."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend and positive momentum; well-supported by MACD."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": 0.05,
+        "signal": "HOLD",
+        "key_rationale": "Stagnant momentum and neutral trend; low volatility suggests range-bound behavior."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Stable bullish trend with low volatility and consistent positive momentum."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Strongest momentum and MACD in the set; RSI is overbought, suggesting potential for a minor pullback."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with negative MACD; currently lacks upside momentum."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.55,
+        "signal": "BUY",
+        "key_rationale": "Solid bullish trend with strong MACD support and moderate momentum."
+      }
+    ],
+    "top_picks": [
+      "LT.NS",
+      "RELIANCE.NS",
+      "ICICIBANK.NS"
+    ],
+    "cautions": [
+      "LT.NS (RSI > 70 indicates overbought conditions)",
+      "RELIANCE.NS (RSI approaching overbought levels)",
+      "INFY.NS (High realized volatility increases risk)"
+    ]
+  },
+  "prompt_tokens": 691,
+  "completion_tokens": 797,
+  "cached_at": "2026-11-19 00:05:24"
+}

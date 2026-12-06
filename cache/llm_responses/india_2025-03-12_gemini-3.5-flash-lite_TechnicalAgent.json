@@ -1,0 +1,80 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-03-12",
+    "market": "India",
+    "macro_outlook": "The Indian market exhibits mixed technical signals with a prevalence of bearish momentum across large-cap stocks. While some banking names show resilience, the IT sector is significantly oversold, suggesting potential for short-term mean reversion but lacking strong trend confirmation.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with RSI at 58.37 indicates moderate strength, but negative MACD suggests lack of bullish conviction."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Strong bearish trend with RSI at 26.84 indicating oversold conditions, yet momentum remains deeply negative at -17.9%."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend with stable volatility and RSI in a healthy range; MACD is nearing a potential crossover."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": -0.8,
+        "signal": "SELL",
+        "key_rationale": "Severe bearish momentum and high volatility (27%) with RSI at 24.77; no signs of trend reversal."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with low volatility; RSI at 54.35 suggests a balanced market state."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.3,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with weak momentum; RSI at 38.54 suggests further downside potential before support is found."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Low volatility and neutral RSI indicate a consolidation phase with no clear directional bias."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend and negative momentum; RSI at 40.4 indicates the stock is drifting lower without immediate support."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "High volatility (27.3%) and neutral RSI suggest a volatile sideways movement."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Positive momentum despite neutral trend; high volatility requires caution for entry."
+      }
+    ],
+    "top_picks": [
+      "HDFCBANK.NS"
+    ],
+    "cautions": [
+      "INFY.NS",
+      "TCS.NS"
+    ]
+  },
+  "prompt_tokens": 687,
+  "completion_tokens": 816,
+  "cached_at": "2026-11-19 00:02:37"
+}

@@ -1,0 +1,65 @@
+{
+  "response": {
+    "date": "2025-08-22",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio balances fundamental strength with defensive positioning. High ROE companies like TCS, INFY, and HDFCBANK/ICICIBANK receive higher weights due to solid balance sheets and reasonable P/E ratios, while HINDUNILVR captures positive momentum. Lower weights are given to higher debt or bearish trend names like LT, SUNPHARMA, and ITC.",
+    "top_overweight": [
+      "TCS.NS",
+      "HDFCBANK.NS",
+      "INFY.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "ITC.NS",
+      "LT.NS",
+      "SUNPHARMA.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The multi-agent debate focused on balancing TCS's high ROE against its negative momentum. The fundamental agent advocated for IT and banking leaders due to solid profitability metrics. Risk management flagged high leverage in LT and BHARTIARTL, leading to conservative allocations. HINDUNILVR's bullish trend and RSI secured a moderate position despite its rich P/E."
+  },
+  "prompt_tokens": 800,
+  "completion_tokens": 574,
+  "cached_at": "2026-11-18 23:53:30"
+}

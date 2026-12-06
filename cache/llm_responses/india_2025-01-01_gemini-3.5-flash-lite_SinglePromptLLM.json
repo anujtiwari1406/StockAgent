@@ -1,0 +1,65 @@
+{
+  "response": {
+    "date": "2025-01-01",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.05
+      }
+    ],
+    "strategy_rationale": "The portfolio balances high ROE, reasonable valuation, and technical stability. Overweight allocations are given to strong IT and banking stocks like TCS, INFY, HDFCBANK, and ICICIBANK due to robust ROE and neutral technicals. Underperformers and expensive stocks like RELIANCE, HINDUNILVR, and LT are kept at minimal weights.",
+    "top_overweight": [
+      "TCS.NS",
+      "HDFCBANK.NS",
+      "INFY.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "RELIANCE.NS",
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "BHARTIARTL.NS"
+    ],
+    "audit_log": "The valuation agent favored INFY and TCS due to attractive P/E ratios and exceptional ROE. The technical agent flagged SUNPHARMA and ITC for solid RSI and momentum readings, while cautioning against RELIANCE and HINDUNILVR due to bearish trends and negative 60-day momentum. The risk management agent capped high volatility counters such as BHARTIARTL and high leverage counters like LT. Consensus was reached by overweighting high-quality IT and banking while minimizing exposure to structurally weak or overvalued names."
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 613,
+  "cached_at": "2026-11-18 23:49:33"
+}

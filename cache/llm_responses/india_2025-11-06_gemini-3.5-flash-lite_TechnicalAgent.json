@@ -1,0 +1,82 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-11-06",
+    "market": "india",
+    "macro_outlook": "The Indian market exhibits mixed momentum with clear divergence between strong bullish trends in large-cap industrials and telecom versus bearish pressure in banking and consumer staples. Volatility remains moderate, suggesting a selective stock-picking environment.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": 0.65,
+        "signal": "BUY",
+        "key_rationale": "Strong bullish trend with solid momentum; RSI approaching overbought territory but currently supported by positive MACD divergence."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "Bearish trend with stagnant momentum; RSI is neutral, indicating lack of clear directional conviction."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with low volatility; price action is consolidating with no clear breakout signal."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": 0.2,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend but showing signs of positive momentum; high volatility warrants caution before initiating long positions."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Strong bearish trend confirmed by negative MACD and weak RSI; momentum is significantly lagging."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": -0.65,
+        "signal": "SELL",
+        "key_rationale": "Persistent bearish trend with RSI nearing oversold levels, but negative MACD suggests further downside risk."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": -0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with low volatility; price is range-bound with no immediate catalyst for a trend reversal."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": 0.7,
+        "signal": "BUY",
+        "key_rationale": "Bullish trend with strong MACD support and healthy momentum; low volatility indicates a stable uptrend."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Consistent bullish trend with moderate RSI and positive momentum; low volatility adds to the stability of the move."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Strongest momentum in the set with a clear bullish trend; RSI is high but supported by robust MACD expansion."
+      }
+    ],
+    "top_picks": [
+      "BHARTIARTL.NS",
+      "LT.NS",
+      "RELIANCE.NS"
+    ],
+    "cautions": [
+      "ICICIBANK.NS",
+      "HINDUNILVR.NS"
+    ]
+  },
+  "prompt_tokens": 686,
+  "completion_tokens": 811,
+  "cached_at": "2026-11-19 00:12:14"
+}

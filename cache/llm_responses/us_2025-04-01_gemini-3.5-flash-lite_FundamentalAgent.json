@@ -1,0 +1,83 @@
+{
+  "response": {
+    "role": "Senior Equity Research Fundamental Analyst",
+    "date": "2025-04-01",
+    "market": "us",
+    "macro_outlook": "The broader US market presents a mix of high valuations in the technology sector tempered by exceptional return on equity profiles. Balance sheet metrics generally remain manageable across mega-caps, though high forward multiples in consumer staples and select tech names require selective stock-picking.",
+    "stock_signals": [
+      {
+        "ticker": "AAPL",
+        "score": -0.2,
+        "signal": "HOLD",
+        "key_rationale": "High trailing P/E of 39.46 and elevated D/E of 84.29% offset an exceptionally high ROE of 142.3%, suggesting stretched valuation despite stellar profitability."
+      },
+      {
+        "ticker": "MSFT",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Attractive forward P/E compression to 20.88, solid ROE of 34.2%, and manageable leverage with a D/E of 28.46% reflect high-quality earnings."
+      },
+      {
+        "ticker": "NVDA",
+        "score": 0.9,
+        "signal": "BUY",
+        "key_rationale": "Massive earnings growth drives a highly compelling forward P/E of 9.59 alongside a phenomenal ROE of 117.2% and robust solvency (D/E 16.97%)."
+      },
+      {
+        "ticker": "AMZN",
+        "score": 0.4,
+        "signal": "BUY",
+        "key_rationale": "Reasonable valuation with trailing P/E at 21.1, solid ROE of 27.4%, and safe leverage ratios support continued steady growth."
+      },
+      {
+        "ticker": "GOOGL",
+        "score": 0.8,
+        "signal": "BUY",
+        "key_rationale": "Bargain valuation among mega-caps with a trailing P/E of 14.79, robust ROE of 44.3%, and strong balance-sheet solvency."
+      },
+      {
+        "ticker": "META",
+        "score": 0.6,
+        "signal": "BUY",
+        "key_rationale": "Attractive forward P/E of 17.31 combined with strong ROE of 32.3% and solid capital structure."
+      },
+      {
+        "ticker": "JPM",
+        "score": 0.5,
+        "signal": "BUY",
+        "key_rationale": "Undemanding valuation with a trailing P/E of 13.78, stable banking-sector ROE of 18.0%, and appropriate leverage."
+      },
+      {
+        "ticker": "JNJ",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Excessively high trailing P/E of 42.24 relative to modest ROE of 20.0% signals poor relative value and limited near-term upside."
+      },
+      {
+        "ticker": "PG",
+        "score": -0.1,
+        "signal": "HOLD",
+        "key_rationale": "Defensive stability is offset by a slightly rich trailing P/E of 25.79 and elevated D/E of 70.34% for a consumer defensive."
+      },
+      {
+        "ticker": "XOM",
+        "score": 0.3,
+        "signal": "HOLD",
+        "key_rationale": "Attractive forward P/E of 13.21 and very low debt-to-equity of 12.57% are balanced by a lower ROE of 15.5%."
+      }
+    ],
+    "top_picks": [
+      "NVDA",
+      "GOOGL",
+      "MSFT",
+      "META"
+    ],
+    "cautions": [
+      "JNJ",
+      "AAPL"
+    ]
+  },
+  "prompt_tokens": 578,
+  "completion_tokens": 976,
+  "cached_at": "2026-11-18 21:35:51"
+}

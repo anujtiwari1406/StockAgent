@@ -1,0 +1,67 @@
+{
+  "response": {
+    "date": "2025-03-12",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.0
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.0
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.0
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.0
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.0
+      }
+    ],
+    "strategy_rationale": "The strategy focuses on allocating capital to equities exhibiting stable or bullish trends, favorable momentum, reasonable valuation, and lower volatility. Stocks with heavy bearish trends and deeply oversold technicals with negative momentum (such as TCS and INFY) were excluded to preserve capital. Top allocations went to RELIANCE, HDFCBANK, ICICIBANK, ITC, and BHARTIARTL.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "HDFCBANK.NS",
+      "ICICIBANK.NS",
+      "ITC.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "HINDUNILVR.NS",
+      "LT.NS",
+      "SUNPHARMA.NS"
+    ],
+    "audit_log": "The multi-agent investment committee reviewed technical trends, RSI levels, momentum, and fundamental valuation metrics. The valuation agent favored low P/E ratios and solid ROE, while the technical agent stressed the importance of avoiding bearish momentum traps. Consensus was reached to concentrate the portfolio into five stable names with neutral-to-bullish trends, filtering out structurally weak candidates."
+  },
+  "prompt_tokens": 803,
+  "completion_tokens": 593,
+  "cached_at": "2026-11-18 23:50:22"
+}

@@ -1,0 +1,62 @@
+{
+  "response": {
+    "date": "2026-01-02",
+    "market": "us",
+    "allocations": [
+      {
+        "ticker": "AAPL",
+        "weight": 0.05
+      },
+      {
+        "ticker": "MSFT",
+        "weight": 0.1
+      },
+      {
+        "ticker": "NVDA",
+        "weight": 0.1
+      },
+      {
+        "ticker": "AMZN",
+        "weight": 0.1
+      },
+      {
+        "ticker": "GOOGL",
+        "weight": 0.2
+      },
+      {
+        "ticker": "META",
+        "weight": 0.05
+      },
+      {
+        "ticker": "JPM",
+        "weight": 0.15
+      },
+      {
+        "ticker": "JNJ",
+        "weight": 0.1
+      },
+      {
+        "ticker": "PG",
+        "weight": 0.05
+      },
+      {
+        "ticker": "XOM",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "Synthesized multi-agent perspectives by overweighting assets with aligned positive technical momentum and fundamental robustness, specifically GOOGL and JPM, while balancing elevated valuations in select names with moderate defensive allocations.",
+    "top_overweight": [
+      "GOOGL",
+      "JPM"
+    ],
+    "top_underweight": [
+      "AAPL",
+      "META",
+      "PG"
+    ],
+    "audit_log": "The Technical agent favored GOOGL, JPM, XOM, and JNJ while flagging MSFT, PG, and NVDA. The Fundamental agent highlighted NVDA, GOOGL, and MSFT while expressing valuation concerns for JNJ and AAPL. The Sentiment agent maintained a neutral view, noting range-bound trading due to a lack of strong catalysts. To resolve conflicts, GOOGL was heavily weighted as it crossed over both technical and fundamental top picks. JPM and XOM received strong allocations based on robust technical setups and sound financials. NVDA and MSFT were given moderate allocations, balancing fundamental growth strength against technical caution. JNJ received a baseline allocation despite fundamental caution due to strong technical backing. AAPL, META, and PG were underweighted due to conflicting signals or cautions across agents."
+  },
+  "prompt_tokens": 420,
+  "completion_tokens": 558,
+  "cached_at": "2026-11-18 23:20:06"
+}

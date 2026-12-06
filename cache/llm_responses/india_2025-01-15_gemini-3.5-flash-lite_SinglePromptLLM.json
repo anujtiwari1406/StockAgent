@@ -1,0 +1,62 @@
+{
+  "response": {
+    "date": "2025-01-15",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.25
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.35
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.02
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.03
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.15
+      }
+    ],
+    "strategy_rationale": "The portfolio emphasizes fundamentally strong information technology leaders with bullish to neutral momentum, high ROE, and reasonable valuations, specifically favoring INFY and TCS. We also allocate moderately to low-volatility telecom leaders like BHARTIARTL while cutting exposure to heavily overvalued or bearish trending stocks.",
+    "top_overweight": [
+      "INFY.NS",
+      "TCS.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "HINDUNILVR.NS",
+      "ITC.NS"
+    ],
+    "audit_log": "The quantitative and fundamental agents debated the merits of the IT sector against defensive staples. Consensus was reached by overweighting INFY and TCS due to exceptional ROE and positive 60-day momentum despite mixed technical trends, while severely underweighting HINDUNILVR and ITC due to high P/E ratios and negative 60-day momentum."
+  },
+  "prompt_tokens": 800,
+  "completion_tokens": 530,
+  "cached_at": "2026-11-18 23:49:38"
+}

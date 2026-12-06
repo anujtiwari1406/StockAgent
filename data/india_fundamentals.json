@@ -1,0 +1,112 @@
+{
+  "RELIANCE.NS": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing",
+    "trailing_pe": 22.46,
+    "forward_pe": 18.47,
+    "return_on_equity": 0.0876,
+    "debt_to_equity": 44.33,
+    "profit_margins": 0.0685,
+    "market_cap": 18444760121344,
+    "beta": 0.18
+  },
+  "TCS.NS": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "trailing_pe": 16.68,
+    "forward_pe": 14.8,
+    "return_on_equity": 0.4557,
+    "debt_to_equity": 9.83,
+    "profit_margins": 0.1822,
+    "market_cap": 8609238876160,
+    "beta": 0.07
+  },
+  "HDFCBANK.NS": {
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
+    "trailing_pe": 17.66,
+    "forward_pe": 13.16,
+    "return_on_equity": 0.11,
+    "debt_to_equity": 45.0,
+    "profit_margins": 0.2653,
+    "market_cap": 12472749654016,
+    "beta": 0.39
+  },
+  "INFY.NS": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "trailing_pe": 14.76,
+    "forward_pe": 13.87,
+    "return_on_equity": 0.2995,
+    "debt_to_equity": 8.57,
+    "profit_margins": 0.1622,
+    "market_cap": 4491057823744,
+    "beta": 0.02
+  },
+  "ICICIBANK.NS": {
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
+    "trailing_pe": 19.66,
+    "forward_pe": 16.3,
+    "return_on_equity": 0.1649,
+    "debt_to_equity": 45.0,
+    "profit_margins": 0.2784,
+    "market_cap": 11503937781760,
+    "beta": 0.19
+  },
+  "HINDUNILVR.NS": {
+    "sector": "Consumer Defensive",
+    "industry": "Household & Personal Products",
+    "trailing_pe": 44.25,
+    "forward_pe": 37.36,
+    "return_on_equity": 0.2156,
+    "debt_to_equity": 3.4,
+    "profit_margins": 0.2203,
+    "market_cap": 4682735419392,
+    "beta": 0.31
+  },
+  "ITC.NS": {
+    "sector": "Consumer Defensive",
+    "industry": "Tobacco",
+    "trailing_pe": 19.68,
+    "forward_pe": 18.0,
+    "return_on_equity": 0.2679,
+    "debt_to_equity": 0.68,
+    "profit_margins": 0.2444,
+    "market_cap": 3717198249984,
+    "beta": -0.07
+  },
+  "LT.NS": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "trailing_pe": 32.04,
+    "forward_pe": 23.09,
+    "return_on_equity": 0.1787,
+    "debt_to_equity": 105.29,
+    "profit_margins": 0.0579,
+    "market_cap": 5722315161600,
+    "beta": 0.49
+  },
+  "SUNPHARMA.NS": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "trailing_pe": 40.95,
+    "forward_pe": 29.8,
+    "return_on_equity": 0.131,
+    "debt_to_equity": 3.62,
+    "profit_margins": 0.1779,
+    "market_cap": 4490355277824,
+    "beta": 0.13
+  },
+  "BHARTIARTL.NS": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "trailing_pe": 41.98,
+    "forward_pe": 25.83,
+    "return_on_equity": 0.2139,
+    "debt_to_equity": 100.02,
+    "profit_margins": 0.1356,
+    "market_cap": 13302503571456,
+    "beta": -0.03
+  }
+}

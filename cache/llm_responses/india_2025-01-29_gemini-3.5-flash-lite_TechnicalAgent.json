@@ -1,0 +1,81 @@
+{
+  "response": {
+    "role": "Quantitative Technical Analyst",
+    "date": "2025-01-29",
+    "market": "India",
+    "macro_outlook": "The Indian market is currently exhibiting a broad-based consolidation phase with a bearish tilt across major large-cap indices. Most stocks are trading below key moving averages with negative MACD momentum, suggesting a lack of immediate buying conviction. Volatility remains moderate, but the prevalence of RSI levels in the 38-50 range indicates a lack of strong directional trend, favoring a defensive or wait-and-see approach until clear support levels are established.",
+    "stock_signals": [
+      {
+        "ticker": "RELIANCE.NS",
+        "score": -0.4,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with negative momentum and RSI approaching oversold territory; lack of support suggests further downside."
+      },
+      {
+        "ticker": "TCS.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "Neutral trend with positive 60d momentum, but MACD remains negative; high volatility warrants caution."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Stagnant price action with neutral RSI and negative MACD; currently range-bound with no clear breakout signal."
+      },
+      {
+        "ticker": "INFY.NS",
+        "score": -0.2,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend and negative MACD despite positive 60d momentum; high volatility indicates significant downside risk."
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "score": 0.1,
+        "signal": "HOLD",
+        "key_rationale": "RSI at 50.62 indicates a neutral state; price action is currently consolidating with low volatility."
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "score": 0.0,
+        "signal": "HOLD",
+        "key_rationale": "Low volatility and neutral RSI suggest a defensive posture; negative momentum keeps the outlook cautious."
+      },
+      {
+        "ticker": "ITC.NS",
+        "score": -0.6,
+        "signal": "SELL",
+        "key_rationale": "Weak RSI at 37.9 and negative momentum indicate a strong bearish trend; high risk of further mean reversion."
+      },
+      {
+        "ticker": "LT.NS",
+        "score": -0.7,
+        "signal": "SELL",
+        "key_rationale": "Significant negative MACD and bearish trend; RSI is nearing oversold levels, indicating sustained selling pressure."
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "score": -0.5,
+        "signal": "SELL",
+        "key_rationale": "Bearish trend with RSI at 40.53 and negative MACD; momentum is clearly tilted to the downside."
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "score": 0.3,
+        "signal": "BUY",
+        "key_rationale": "One of the few stocks with positive MACD and low volatility; shows relative strength compared to the broader market."
+      }
+    ],
+    "top_picks": [
+      "BHARTIARTL.NS"
+    ],
+    "cautions": [
+      "LT.NS",
+      "ITC.NS",
+      "RELIANCE.NS"
+    ]
+  },
+  "prompt_tokens": 681,
+  "completion_tokens": 867,
+  "cached_at": "2026-11-19 00:00:52"
+}

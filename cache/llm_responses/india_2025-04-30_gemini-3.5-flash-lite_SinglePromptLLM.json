@@ -1,0 +1,63 @@
+{
+  "response": {
+    "date": "2025-04-30",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.08
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.12
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.1
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy leans into strong bullish momentum and robust financial metrics among high-performing Indian equities while remaining cautious on assets showing neutral trends and negative momentum. Financial heavyweights such as HDFCBANK and ICICIBANK, alongside momentum leaders like RELIANCE, receive higher weightings to capture prevailing market trends. Lower volatility stocks with steady returns like ITC and SUNPHARMA provide a defensive anchor.",
+    "top_overweight": [
+      "RELIANCE.NS",
+      "HDFCBANK.NS",
+      "ICICIBANK.NS"
+    ],
+    "top_underweight": [
+      "TCS.NS",
+      "INFY.NS",
+      "LT.NS"
+    ],
+    "audit_log": "The quantitative risk and momentum agent debated the allocation by weighing 60-day momentum alongside technical RSI indicators. TCS and INFY displayed neutral trends and negative 60-day momentum, resulting in lower weights. Conversely, banking leaders HDFCBANK and ICICIBANK exhibited strong bullish trends, solid RSI scores, and steady return profiles, justifying larger overweight allocations. RELIANCE was granted a high weight due to its leading positive 60-day momentum of 12.1% and bullish trend alignment."
+  },
+  "prompt_tokens": 808,
+  "completion_tokens": 596,
+  "cached_at": "2026-11-18 23:51:13"
+}

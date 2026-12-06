@@ -1,0 +1,66 @@
+{
+  "response": {
+    "date": "2025-10-07",
+    "market": "india",
+    "allocations": [
+      {
+        "ticker": "RELIANCE.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "TCS.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "weight": 0.15
+      },
+      {
+        "ticker": "INFY.NS",
+        "weight": 0.2
+      },
+      {
+        "ticker": "ICICIBANK.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "HINDUNILVR.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "ITC.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "LT.NS",
+        "weight": 0.1
+      },
+      {
+        "ticker": "SUNPHARMA.NS",
+        "weight": 0.05
+      },
+      {
+        "ticker": "BHARTIARTL.NS",
+        "weight": 0.15
+      }
+    ],
+    "strategy_rationale": "The portfolio strategy balances fundamental strength with technical resilience in a largely bearish market environment. Overweight positions are assigned to high ROE and reasonably valued IT and telecom leaders like INFY, TCS, and BHARTIARTL, alongside stable banking exposure via HDFCBANK. Lower allocations are given to bearish momentum stocks with stretched valuations or high leverage.",
+    "top_overweight": [
+      "INFY.NS",
+      "TCS.NS",
+      "HDFCBANK.NS",
+      "BHARTIARTL.NS"
+    ],
+    "top_underweight": [
+      "RELIANCE.NS",
+      "ICICIBANK.NS",
+      "HINDUNILVR.NS",
+      "ITC.NS",
+      "SUNPHARMA.NS"
+    ],
+    "audit_log": "The multi-agent evaluation highlighted widespread bearish trends across the Indian market universe. The valuation agent favored IT giants INFY and TCS due to strong ROE (29.9% and 45.6% respectively) and attractive P/E ratios. The technical agent flagged LT and BHARTIARTL for maintaining bullish price action despite sector headwinds. Risk management successfully moderated exposure to high leverage names like LT and stretched valuations like HINDUNILVR and SUNPHARMA. Final weights were consolidated to sum precisely to 1.0."
+  },
+  "prompt_tokens": 800,
+  "completion_tokens": 618,
+  "cached_at": "2026-11-18 23:53:57"
+}
